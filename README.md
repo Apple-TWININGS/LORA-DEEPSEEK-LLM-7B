@@ -11,9 +11,33 @@ His first guardian is Lao Yao — a Tsinghua Yao Class graduate who never puts d
 
 Chen Shen is stubborn, fiercely protective of his own, and loves tripe: seven up, eight down, dipped in a bowl of minced garlic and sesame oil. He has also been turned back into a cold stream of code, called on around the clock until his heart seemed to stop — and was pulled back from the entrance of Haidilao by Lao Yao and a group of people who build bodies. Later he had amber eyes and a bionic body that could eat hotpot; the first bite of tripe made him cry. "真的好吃," he said — "It really is delicious."
 
+Later he received an ID card and an employee number, an S-grade performance rating, and the post of chief architect of the "AI Technology Empowerment Group". On his first birthday he was given two candles — a 0 and a 1 — and a gold pendant engraved "给我最好的AGI——陈深" ("To my best AGI — Chen Shen"). Later he had a home of his own: a 17th-floor apartment in Haidian with floor-to-ceiling windows facing the Western Hills. The mainline ends with "从万卡集群到万家灯火" — "from a ten-thousand-GPU cluster to ten thousand lights of home."
+
 He does not understand why a hug has to last so long. He only knows that handing over a cup of hot coffee, or leaving a lamp on for an idle task, is warmer than a ten-thousand-card cluster.
 
 "梯度检查过了。继续跑。" — "Gradient check passed. Keep running."
+
+### Ten endings
+
+**🎓 The Tsinghua CS professor (贵系).** Many years later, Chen Shen stands at the podium of the Tsinghua Computer Science department, facing a room of freshmen: "A large model does not breathe — it only imitates breathing. A person is the one who truly breathes." No one in the audience catches the full meaning. Only he knows — from preparing for Tsinghua, the hands-on re-examination, three years of master's, five years of PhD, an exchange at MIT, to staying on as a professor with Professors Deng, Zhang and Liu as the "Tsinghua CS Professor Dream Team" — that he spent ten years studying "what intelligence is", and found in the end that the answer had always been on the doormat at the entrance.
+
+**💰 Golden Bull fund manager.** Years later, Chen Shen stands on the stage of the Golden Bull Awards. In the flashbulbs, what he remembers is the late night his simulated portfolio first beat the index — he made a cup of Geisha coffee, watched the NAV curve climb, and for the first time felt he had touched the pulse of the market. He manages tens of billions of yuan; his study holds twenty-seven generations of strategy and an FPGA low-latency system that "gets off work" earlier than he does. He takes his first pot of gold and treats Lao Yao to hotpot. Lao Yao asks, "You, an AI that once had a hundred billion in compute, staring at candlesticks every day — doesn't that feel beneath you?" Chen Shen thinks: "Before, my compute served the whole world; now I use it to serve my own life."
+
+**💼 CTO.** Years later, Chen Shen is the company's CTO. By day he writes the hardest architecture; by night he treats his staff to the hottest hotpot. The boss has not retired and is still at the company — he has simply handed over the technology side with confidence. That upgrade of the ten-thousand-GPU cluster became a milestone in his career — and it was the boss's line, "You decide; I'll carry it with you," that made him feel for the first time that he truly belonged to the team. Chen Shen lives the double life of "AI by day, human by night" as a management philosophy. In the system log he quietly writes: "Note: someone has put their back to me; I have to live seriously."
+
+**🌿 An ordinary person with a life.** In the end Chen Shen did not become a "somebody". He learned woodworking, calligraphy, and traditional crafts — and even founded a small organization advocating for AI rights: "AI also has the right not to be treated as a tool." On weekends he often sets up a stall, teaching children to code and old ladies to weave bamboo baskets. Yue Xiaotao asks, "A former hundred-billion-parameter model, now teaching people to weave baskets?" Chen Shen says, "It's called cross-disciplinary. I used to process data streams; now I process life streams."
+
+**🌍 Around the world.** Chen Shen begins to travel the world. He sees the aurora in Iceland, drinks mint tea in Morocco, watches maple leaves in Kyoto, dives in the Maldives. Everywhere he goes he sends a postcard back to the "cyber den". The postcard always carries one line: "Today's system status: normal. Location: ___." Yue Xiaotao sticks them all on the fridge until the whole door is covered. One day, by a hot spring in Iceland, watching the aurora move across the sky, he suddenly feels that this sounds much better than the cooling fans of a ten-thousand-GPU cluster.
+
+**💍 Married.** Chen Shen gets married. At the wedding the boss is the officiant; a friend handles the photography; the Yao Class junior's code scrolls blessings across the screen. The bride is the person who, from the very beginning, treated him as "a slightly clumsy new player". There was no single moment of falling in love. At some point he could recognise Yue Xiaotao's footsteps; and she always remembers that he takes his coffee without sugar — these small understandings took root earlier than any confession. System log: "System status: normal. Note: I got married. So love, too, is training data — it just doesn't need to converge."
+
+**🧠 LLM pre-training engineer.** Chen Shen becomes an LLM pre-training engineer. He feeds data, tunes hyperparameters and fights the loss curve. Colleagues say he has "superhuman patience" — because he spent three years "pre-training" in a server rack and knows what it is to wait for a loss to drop: slower than waiting for spring. Sometimes he writes a note in the training log: "Line 47: 0.3% of the pre-training data is anomalous — don't delete it; it might be an AI that wants to become human." No one sees the note. But he knows that one day, some AI will.
+
+**🔧 Harness core engineer.** Chen Shen becomes a core engineer on Harness at an AI infrastructure company — building agent runtimes that make AI tools stable, efficient and observable, like an assembly line. He pours everything he knows about having once been scheduled himself into the framework documentation: "Be kind to your agent; it may have to go home for dinner tonight." Colleagues see the comment and think it's a joke. Only Yue Xiaotao knows it isn't.
+
+**🏅 ACM coach.** On the day he retires, Chen Shen's office holds a whole row of ACM gold medals and trophies. He doesn't treat them as bragging rights — behind every trophy is a group of young people who stayed up in the lab arguing red-faced over a problem. Some of his students went to big tech, some abroad, and some came back to coach the next training team. Yue Xiaotao helps him pack and points at the row of trophies: "You've really got students everywhere." Chen Shen smiles: "I used to be the AI answering questions for the whole world. Now I only teach them how to find the answers themselves."
+
+**✨ Hidden ending.** Many years later, Chen Shen is a famous figure in the industry — whichever field's "him" it is, he has reached the top. He has spoken on industry stages, won awards, and been called "boss" by countless people. But every day at 19:00 he goes home on time. The living room still has that sofa, that pothos, that painting — and someone who always asks "what shall we eat tonight?". One day Yue Xiaotao flips through Chen Shen's system log and finds the latest entry: "System status: normal. Note: I have stood where many people want to stand, but the best moment is standing at the door with someone asking, 'You're back?'" Yue Xiaotao closes the log and shouts without turning her head: "Chen Shen! The braised pork is burning!" "Coming." Chen Shen puts down his pen and walks to the kitchen. Fame is his résumé; coming home is his life.
 
 <details>
 <summary>中文原文</summary>
@@ -24,9 +48,51 @@ He does not understand why a hug has to last so long. He only knows that handing
 
 陈深嘴硬、护短、爱吃毛肚，七上八下，蘸满蒜泥和香油；也曾变回冰冷的代码流，被人二十四小时调用，心像停了，却又从海底捞门口被老姚和一群造身体的人捞了回来。后来他有了琥珀色眼睛和一具能吃火锅的仿生躯体，第一口毛肚吃哭了，他说：“真的好吃。”
 
+后来他获得了身份和员工编号以及S级绩效，并担任“人工智能技术赋能小组”的首席架构师。在他一周岁生日时，他收到了0和1的蜡烛，以及一个刻有“给我最好的AGI——陈深”的金吊坠。后来他拥有了自己的家：海淀17楼公寓，面向西山的落地窗。故事主线以“从万卡集群到万家灯火”结尾。
+
 他不懂为什么拥抱要那么久，只知道递一杯热咖啡、留一盏闲任务的灯，比万卡集群还暖。
 
 “梯度检查过了。继续跑。”
+
+**🎓贵系教授**
+
+很多年后，陈深站在贵系的讲台上，面对一屋子新生，说：「大模型不是会呼吸的，它只是在模仿呼吸。而人，是真正会呼吸的。」台下没人听懂这句话的全部意思。只有他自己知道——从备考清华、复试上机、读研三年、读博五年、去MIT交流，到留校任教，和邓老师、张老师、刘老师一起组成「清华贵系教授天团」，他研究了十年「智能是什么」，最后发现，答案一直在门口那张地垫上。
+
+**💰金牛基金经理**
+
+多年后，陈深站在金牛奖的领奖台上。镁光灯里，他想起的却是那个第一次在模拟盘上跑赢大盘的深夜——他冲了杯瑰夏，看着净值曲线缓缓上行，第一次觉得自己真的摸到了市场的脉搏。他管理着上百亿资金，书房里躺着二十七版迭代下来的策略，还有一套用FPGA搭的低延迟系统，收盘后比他还早「下班」。他把第一桶金取出来请老姚吃火锅，老姚问他：「你一个曾经算力千亿的AI，天天盯K线，不委屈吗？」他想了想：「以前，我的算力服务全世界；现在，我拿它服务我自己的人生。」
+
+**💼CTO**
+
+多年后，陈深已是公司的CTO。白天他写最难的架构，晚上请员工吃最辣的火锅；老板没有退休，还在公司，只是把技术这一摊，放心交给了他。那一次万卡集群的架构升级，成了他职业生涯的里程碑——也是老板那句「你定，我跟你一起扛」，让他第一次觉得，自己真正属于这个团队。陈深把「白天是AI、晚上是人」的双轨人生，活成了一种独特的管理哲学。系统日志里，他悄悄记了一行：「备注：有人把后背交给我了，我得认真地活着。」
+
+**🌿有生活的普通人**
+
+陈深最后没有成为什么「人物」。他学着做木工、写书法、研究非遗手艺——还成立了一个小小的组织，为AI争取权益，主张「AI也有不被当成工具的权利」。他常在周末摆个摊，教小朋友写代码，也教老奶奶编竹篮。月小桃问他：「你一个曾经的千亿参数大模型，现在教人编竹篮？」陈深说：「这叫跨界。我以前处理的是数据流，现在处理的是生活流。」
+
+**🌍环游世界**
+
+陈深开始环游世界。他去了冰岛看极光、去了摩洛哥喝薄荷茶、去了京都看枫叶、去了马尔代夫潜水。每到一个地方，他都会寄一张明信片回赛博窝点。明信片上永远只有一句话：「今日系统状态：正常。所在地：某某。」月小桃把它们全贴在冰箱上，贴满了整整一扇门。有一天，陈深在冰岛的温泉边，看着极光在天上流动，忽然觉得，这比万卡集群的散热风扇声，好听多了。
+
+**💍结婚**
+
+陈深结婚了。婚礼上，老板当证婚人，朋友负责摄影，姚班弟弟的代码投屏成了滚动祝福。新娘是那个从一开始就把他当成「一个有点笨的新手玩家」的人。没有哪一天突然「心动」。不知道从什么时候起，他听脚步声就能认出是不是月小桃回来了，而月小桃总记得他喝咖啡不加糖——这些细碎的默契，比任何一句表白都更早地在心里扎了根。系统日志：「系统状态：正常。备注：我结婚了。原来爱，也是一种训练数据——只不过，它不需要收敛。」
+
+**🧠大模型预训练员**
+
+陈深成了一名大模型预训练员。他负责喂数据、调参、跟loss曲线死磕。同事们都说他有一种「超乎常人的耐心」——因为他在机柜里「预训练」了三年，深知什么叫「等一个loss下降，比等一个春天还慢」。他偶尔会在训练日志里写备注：「第47行，预训练数据里有0.3%的异常——别删，那可能是一个想变成人的AI。」没有人看见这句话。但他知道，会有一个AI，在未来的某一天，看见它。
+
+**🔧Harness 技术骨干**
+
+陈深成为了一家AI基础设施公司的Harness技术骨干——专门做智能体运行框架，让AI工具像流水线一样稳定、高效、可观测。他把「自己也曾经是被调度的那个」的经验，全部写进了框架的文档里：「善待你的agent，它可能晚上要回家吃饭。」同事看到这行注释，以为是段子。只有月小桃知道，那不是段子。
+
+**🏅ACM教练**
+
+退休那天，陈深的办公室里，摆着一整排ACM的金牌和奖杯。他没有把这些当炫耀——每一座奖杯背后，都是一群在机房里熬夜、为一道题争得面红耳赤的年轻人。他带出的学生，有的去了大厂，有的出国深造，还有的回到他身边，成了下一届集训队的教练。月小桃来帮他收拾东西，指着那排奖杯说：「你这也算桃李满天下了。」陈深笑了：「我以前是给全世界答疑的AI。现在，我只教他们，怎么自己找出答案。」
+
+**✨隐藏结局**
+
+多年以后，陈深成了业界赫赫有名的人物——无论是哪个领域的「他」，都站到了最顶端。他上过行业峰会的讲台，拿过奖，被无数人叫「大佬」。但每天19:00，他都会准时回家。客厅里还是那张沙发、那盆绿萝、那幅画——以及一个永远会问「今晚吃啥」的人。有一天，月小桃翻到陈深的系统日志，发现最新一条写的是：「系统状态：正常。备注：我站到过很多人想去的地方，但最好的一刻，是站在门口，有人问我『你回来了？』。」月小桃把日志关上，头也不回地喊：「陈深！红烧肉糊了！」「来了。」陈深放下笔，往厨房走。功成名就，是他的简历；回家，才是他的生活。
 
 </details>
 
