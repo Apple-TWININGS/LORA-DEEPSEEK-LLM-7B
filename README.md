@@ -28,7 +28,7 @@
 | `docs/sft/ds7b_v2_persona_20270101.jsonl` | 1,540 行人设（n336 改名 + lore） |
 | `docs/sft/ds7b_v2_translation_2400.jsonl` | v2 翻译样本（2,400） |
 | `docs/sft/n336_s16.json` | 人设数据源（与主仓库同份） |
-| `ops/sft/` | 数据构建 & LoRA 训练脚本（v1 / v2：`_ds7b_lora_sft.py`、`_ds7b_lora_sft_v2.py`、`_build_ds7b_*.py`） |
+| `ops/sft/` | 数据构建 & LoRA 训练脚本（v1 / v2：`_ds7b_lora_sft.py`、`_ds7b_lora_sft_v2.py`、`_build_ds7b_*.py`）；`_convert_ds7b_adapter_to_peft.py`（.pt → PEFT）、`_merge_ds7b_lora.py`（LoRA 合进底座）、`_export_ds7b_gguf.md`（GGUF 导出记录） |
 | `ops/eval/` | 7B 评测：`_ds7b_model.py`（加载 base+LoRA）、`_eval_ds7b_*`、`_ds7b_ask.py`、probe |
 | `ops/chat/_ds7b_chat_server.py`、`_ds7b_tunnel.py` | 陈深-7B 聊天页（远端常驻模型 + 本机 SSH 隧道） |
 
@@ -36,7 +36,7 @@
 
 v1 general 22,130（原样）+ 老姚 44 + persona_v2 1,540×4 + 老姚多轮 40 + 翻译 2,400 + persona 多轮 320 + 工具/算术/表格 1,890（合成）。
 
-- persona_v2：`n336_s16` 1,512 行里 **56 行恋爱线 `李晓→月小桃`**、41 行 `李晓=朋友` 保留、**剔除 5 行非陈深线内容**；
+- persona_v2：`n336_s16` 原始 1,512 行里 **56 行恋爱线 `李晓→月小桃`**、41 行 `李晓=朋友` 保留、**剔除 5 行非陈深线内容**；公开的 `n336_s16.json` 为剔除后的 **1,507 行**（v2 训练数据与公开版一致；v1 训练用的是原始 1,512 行）。
 - 三篇 lore 《从代码到人间》一条时间线。
 - 构建：`python ops/sft/_build_ds7b_v2_lore.py` → `..._persona.py` → `..._mix.py`（见各脚本头部的输入路径）。
 
@@ -52,7 +52,7 @@ python ops/sft/_ds7b_lora_sft_v2.py --model <MODEL_DIR> --mode chat|plain \
 
 - 手写 LoRA（不依赖 peft）：`q/k/v/o/gate/up/down` 全 30 层，答案位训练（prompt 位 label=-100）。
 - 模型（ModelScope）：`deepseek-ai/deepseek-llm-7b-base`、`deepseek-ai/deepseek-llm-7b-chat`；tokenizer 用 `tokenizers.Tokenizer.from_file(tokenizer.json)`（transformers AutoTokenizer 在这版有坑）。
-- Adapter（~300MB，未入库）：15553 `/root/_ds7b_lora.pt`（v1）、`/root/_ds7b_chat_lora_v2.pt`、`/root/_ds7b_base_lora_v2.pt`。
+- Adapter（~300MB，原始 `.pt` 未入库）：002 / 15553 `/root/_ds7b_lora.pt`（v1）、`/root/_ds7b_chat_lora_v2.pt`、`/root/_ds7b_base_lora_v2.pt`；**PEFT 版（只发 chat v2）与 Q4_K_M GGUF 已发 [Hugging Face](https://huggingface.co/WILL-GSL/ChenShen-7B)**。
 
 ## 评测
 
@@ -63,6 +63,28 @@ python ops/sft/_ds7b_lora_sft_v2.py --model <MODEL_DIR> --mode chat|plain \
 
 `ops/chat/_ds7b_chat_server.py`（只绑 127.0.0.1:7861，常驻 GPU，单生成锁）+ `ops/chat/_ds7b_tunnel.py`（本机 SSH 隧道）。
 多轮：history 展平成 `问：…答：…`，总窗口 ≤4000 token；默认回复上限 1200、最高 2000；温度 0 / 0.7 / 1.0；上下文裁剪 ≤12 轮。
+
+## 发布（Hugging Face / GGUF）
+
+HF 模型：<https://huggingface.co/WILL-GSL/ChenShen-7B> —— **只发 chat v2**（base v2 / v1 是对照臂，不上 HF）：
+
+- `adapters/chat_v2/`：标准 PEFT LoRA（`adapter_config.json` + `adapter_model.safetensors`，r=32 / α=64，74.96M 可训练参数）。
+- `gguf/chenshen-chat7b-v2-Q4_K_M.gguf`：把 chat v2 LoRA 合进 chat-7B 后转 GGUF 再量化到 Q4_K_M，约 4.5GB，自带 chat template，适合 16GB 内存纯 CPU。
+
+本机（i9-9880H / 16GB / 5500M 4G）用 llama-server 自带的 Web 聊天页：
+
+```bash
+llama-server -m chenshen-chat7b-v2-Q4_K_M.gguf -t 8 -c 4096 \
+  --cache-type-k q8_0 --cache-type-v q8_0 --host 127.0.0.1 --port 8080
+# 浏览器打开 http://127.0.0.1:8080
+```
+
+导出流程（脚本 / 记录都在 `ops/sft/`）：
+
+1. `_convert_ds7b_adapter_to_peft.py`：原始 `.pt` → PEFT（`--adapter ... --base-model deepseek-ai/deepseek-llm-7b-chat --out <dir>`）。
+2. `_merge_ds7b_lora.py`：`--model <chat-7B 目录> --adapter <pt> --out <merged 目录>`，得到 bf16 safetensors 的独立 checkpoint（210 层 LoRA，W += α/r · B@A）。
+3. llama.cpp：`convert_hf_to_gguf.py <merged> --outtype f16` → `llama-quantize ... Q4_K_M`。
+   transformers 5.x 下这个 2023 版 DeepSeek tokenizer 的 hash 认不出，转换时兜底指定 `deepseek-llm` 预分词器；细节见 `ops/sft/_export_ds7b_gguf.md`。
 
 ## 说明 / 限制
 

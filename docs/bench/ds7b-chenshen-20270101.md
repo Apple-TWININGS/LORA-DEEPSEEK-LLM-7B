@@ -26,6 +26,8 @@
 | 陈深人格 | 6,048 | `docs/sft/n336_s16.json` 1,512 条 × **4** |
 | 老姚原始记忆 | 44 | `C:\my_projects\Professional Agent\logs\system\memory_chat_lao_yao.json` 11 轮对话 × **4**；按 `用户原话\n老姚：` → assistant 回复 做成 SFT 行（"梯度检查过了，继续跑"、毛肚几秒、糖拌西红柿、保温杯都在） |
 
+> 注：公开的 `docs/sft/n336_s16.json` 是 v2 用的 **1,507 行**版（已去掉 5 行非陈深线内容）；v1 训练用的是原始 1,512 行，v1 adapter 不在仓库 / HF。
+
 `docs/bench/ds7b-chenshen-20270101/`：`mix_summary.json`、`laoyao_pairs.jsonl`（11 条原始 pair）、`probe_gpu.json`、`probe_after.json`。
 配比：综合 79% / 人格 21%（陈深 + 老姚）。
 
@@ -184,4 +186,3 @@ v3en 用 `问：{q}\n答：` + greedy + max_new=`max_tok or 96`；WMT23 用 V33 
 - 训练脚本 `ops/sft/_ds7b_lora_sft_v2.py`：base=plain 问/答、chat=User:/Assistant:（`<BOS>User: …\n\nAssistant: …<EOS>`，只算 answer loss，
   r=32/α=64、maxlen 1024、lr 2e-4、bs 8、1 epoch、warmup 60、cosine→2e-5）。
 - 计划：先 **chat-7B LoRA v2**（15553，chat 模型从 002 拷过去）；随后 base-7B v2 做 A/B。评测：610-v1 / v3en / WMT23 / HardBench v1 + 设定题（月小桃、陈臣等）。
-
