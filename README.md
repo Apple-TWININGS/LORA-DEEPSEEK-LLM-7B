@@ -104,6 +104,11 @@ He does not understand why a hug has to last so long. He only knows that handing
 
 > Per-dimension: semantic scores; each cell is the number of correct answers, the column header is the denominator, and greener means higher accuracy. Rows follow the main chart (descending semantic total).
 
+### External panels
+
+- External full panels (2027-01-02, **bf16 lossless merged**, transformers, chat template, greedy): **CMMLU 5,724/11,582 (49.4%)**; **GSM8K 658/1,319 (49.9%)**; **IFEval strict 187/541 (34.6%) / loose 199/541 (36.8%)**. Details: `docs/bench/ds7b-v2-external-full-20270102.md`.
+- External small panels (2027-01-01, **Q4_K_M GGUF**, llama.cpp, chat template, greedy; kept for comparison): **CMMLU-150 68/150 (45.3%)**; **GSM8K-100 46/100**; **IFEval-150 strict 50/150 (33.3%) / loose 52/150 (34.7%)**. Details: `docs/bench/ds7b-v2-external-20270101.md`.
+
 ## Downloads
 
 | Model | Link |
@@ -141,8 +146,6 @@ He does not understand why a hug has to last so long. He only knows that handing
 - 610-v1 three rulers: chat v2 rule 443 / strict 433 / **semantic V4 Flash 456**; base v2 410 / 400 / 410. Same ruler: V3.2 459, Flash 530, v4-pro 520, R1-7B 244.
 - 610-v3en: chat v2 **460 / 610**.
 - WMT23 (zh↔en, 100 sentences each, COMET-22): chat v2 **0.8093** (en→zh 0.8323 / zh→en 0.7862).
-- External full panels (2027-01-02, **bf16 lossless merged**, transformers, chat template, greedy): **CMMLU 5,724/11,582 (49.4%)**; **GSM8K 658/1,319 (49.9%)**; **IFEval strict 187/541 (34.6%) / loose 199/541 (36.8%)**. Details: `docs/bench/ds7b-v2-external-full-20270102.md`.
-- External small panels (2027-01-01, **Q4_K_M GGUF**, llama.cpp, chat template, greedy; kept for comparison): **CMMLU-150 68/150 (45.3%)**; **GSM8K-100 46/100**; **IFEval-150 strict 50/150 (33.3%) / loose 52/150 (34.7%)**. Details: `docs/bench/ds7b-v2-external-20270101.md`.
 
 ## Reproduce / layout
 
