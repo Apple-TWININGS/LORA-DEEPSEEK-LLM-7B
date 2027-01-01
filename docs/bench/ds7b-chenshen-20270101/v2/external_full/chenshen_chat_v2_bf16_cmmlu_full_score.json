@@ -1,0 +1,346 @@
+{
+ "name": "chenshen_chat_v2_bf16",
+ "condition": "bf16 lossless merged; chat template; greedy; CMMLU test full 67 subjects",
+ "n": 11582,
+ "correct": 5723,
+ "accuracy": 0.4941288205836643,
+ "correct_simple": 5724,
+ "accuracy_simple": 0.49421516145743394,
+ "by_subject": {
+  "agronomy": {
+   "correct": 71,
+   "n": 169,
+   "accuracy": 0.42011834319526625
+  },
+  "anatomy": {
+   "correct": 51,
+   "n": 148,
+   "accuracy": 0.34459459459459457
+  },
+  "ancient_chinese": {
+   "correct": 51,
+   "n": 164,
+   "accuracy": 0.31097560975609756
+  },
+  "arts": {
+   "correct": 128,
+   "n": 160,
+   "accuracy": 0.8
+  },
+  "astronomy": {
+   "correct": 67,
+   "n": 165,
+   "accuracy": 0.40606060606060607
+  },
+  "business_ethics": {
+   "correct": 108,
+   "n": 209,
+   "accuracy": 0.5167464114832536
+  },
+  "chinese_civil_service_exam": {
+   "correct": 79,
+   "n": 160,
+   "accuracy": 0.49375
+  },
+  "chinese_driving_rule": {
+   "correct": 93,
+   "n": 131,
+   "accuracy": 0.7099236641221374
+  },
+  "chinese_food_culture": {
+   "correct": 77,
+   "n": 136,
+   "accuracy": 0.5661764705882353
+  },
+  "chinese_foreign_policy": {
+   "correct": 64,
+   "n": 107,
+   "accuracy": 0.5981308411214953
+  },
+  "chinese_history": {
+   "correct": 180,
+   "n": 323,
+   "accuracy": 0.5572755417956656
+  },
+  "chinese_literature": {
+   "correct": 108,
+   "n": 204,
+   "accuracy": 0.5294117647058824
+  },
+  "chinese_teacher_qualification": {
+   "correct": 114,
+   "n": 179,
+   "accuracy": 0.6368715083798883
+  },
+  "clinical_knowledge": {
+   "correct": 108,
+   "n": 237,
+   "accuracy": 0.45569620253164556
+  },
+  "college_actuarial_science": {
+   "correct": 23,
+   "n": 106,
+   "accuracy": 0.2169811320754717
+  },
+  "college_education": {
+   "correct": 66,
+   "n": 107,
+   "accuracy": 0.616822429906542
+  },
+  "college_engineering_hydrology": {
+   "correct": 42,
+   "n": 106,
+   "accuracy": 0.39622641509433965
+  },
+  "college_law": {
+   "correct": 52,
+   "n": 108,
+   "accuracy": 0.48148148148148145
+  },
+  "college_mathematics": {
+   "correct": 30,
+   "n": 105,
+   "accuracy": 0.2857142857142857
+  },
+  "college_medical_statistics": {
+   "correct": 38,
+   "n": 106,
+   "accuracy": 0.3584905660377358
+  },
+  "college_medicine": {
+   "correct": 121,
+   "n": 273,
+   "accuracy": 0.4432234432234432
+  },
+  "computer_science": {
+   "correct": 95,
+   "n": 204,
+   "accuracy": 0.46568627450980393
+  },
+  "computer_security": {
+   "correct": 89,
+   "n": 171,
+   "accuracy": 0.52046783625731
+  },
+  "conceptual_physics": {
+   "correct": 65,
+   "n": 147,
+   "accuracy": 0.4421768707482993
+  },
+  "construction_project_management": {
+   "correct": 59,
+   "n": 139,
+   "accuracy": 0.4244604316546763
+  },
+  "economics": {
+   "correct": 75,
+   "n": 159,
+   "accuracy": 0.4716981132075472
+  },
+  "education": {
+   "correct": 97,
+   "n": 163,
+   "accuracy": 0.5950920245398773
+  },
+  "electrical_engineering": {
+   "correct": 71,
+   "n": 172,
+   "accuracy": 0.4127906976744186
+  },
+  "elementary_chinese": {
+   "correct": 120,
+   "n": 252,
+   "accuracy": 0.47619047619047616
+  },
+  "elementary_commonsense": {
+   "correct": 101,
+   "n": 198,
+   "accuracy": 0.51010101010101
+  },
+  "elementary_information_and_technology": {
+   "correct": 153,
+   "n": 238,
+   "accuracy": 0.6428571428571429
+  },
+  "elementary_mathematics": {
+   "correct": 70,
+   "n": 230,
+   "accuracy": 0.30434782608695654
+  },
+  "ethnology": {
+   "correct": 76,
+   "n": 135,
+   "accuracy": 0.562962962962963
+  },
+  "food_science": {
+   "correct": 81,
+   "n": 143,
+   "accuracy": 0.5664335664335665
+  },
+  "genetics": {
+   "correct": 63,
+   "n": 176,
+   "accuracy": 0.35795454545454547
+  },
+  "global_facts": {
+   "correct": 86,
+   "n": 149,
+   "accuracy": 0.5771812080536913
+  },
+  "high_school_biology": {
+   "correct": 49,
+   "n": 169,
+   "accuracy": 0.28994082840236685
+  },
+  "high_school_chemistry": {
+   "correct": 47,
+   "n": 132,
+   "accuracy": 0.3560606060606061
+  },
+  "high_school_geography": {
+   "correct": 65,
+   "n": 118,
+   "accuracy": 0.5508474576271186
+  },
+  "high_school_mathematics": {
+   "correct": 34,
+   "n": 164,
+   "accuracy": 0.2073170731707317
+  },
+  "high_school_physics": {
+   "correct": 41,
+   "n": 110,
+   "accuracy": 0.37272727272727274
+  },
+  "high_school_politics": {
+   "correct": 60,
+   "n": 143,
+   "accuracy": 0.4195804195804196
+  },
+  "human_sexuality": {
+   "correct": 61,
+   "n": 126,
+   "accuracy": 0.48412698412698413
+  },
+  "international_law": {
+   "correct": 81,
+   "n": 185,
+   "accuracy": 0.43783783783783786
+  },
+  "journalism": {
+   "correct": 103,
+   "n": 172,
+   "accuracy": 0.5988372093023255
+  },
+  "jurisprudence": {
+   "correct": 212,
+   "n": 411,
+   "accuracy": 0.5158150851581509
+  },
+  "legal_and_moral_basis": {
+   "correct": 177,
+   "n": 214,
+   "accuracy": 0.8271028037383178
+  },
+  "logical": {
+   "correct": 50,
+   "n": 123,
+   "accuracy": 0.4065040650406504
+  },
+  "machine_learning": {
+   "correct": 40,
+   "n": 122,
+   "accuracy": 0.32786885245901637
+  },
+  "management": {
+   "correct": 123,
+   "n": 210,
+   "accuracy": 0.5857142857142857
+  },
+  "marketing": {
+   "correct": 103,
+   "n": 180,
+   "accuracy": 0.5722222222222222
+  },
+  "marxist_theory": {
+   "correct": 118,
+   "n": 189,
+   "accuracy": 0.6243386243386243
+  },
+  "modern_chinese": {
+   "correct": 38,
+   "n": 116,
+   "accuracy": 0.3275862068965517
+  },
+  "nutrition": {
+   "correct": 74,
+   "n": 145,
+   "accuracy": 0.5103448275862069
+  },
+  "philosophy": {
+   "correct": 61,
+   "n": 105,
+   "accuracy": 0.580952380952381
+  },
+  "professional_accounting": {
+   "correct": 102,
+   "n": 175,
+   "accuracy": 0.5828571428571429
+  },
+  "professional_law": {
+   "correct": 80,
+   "n": 211,
+   "accuracy": 0.3791469194312796
+  },
+  "professional_medicine": {
+   "correct": 134,
+   "n": 376,
+   "accuracy": 0.35638297872340424
+  },
+  "professional_psychology": {
+   "correct": 135,
+   "n": 232,
+   "accuracy": 0.5818965517241379
+  },
+  "public_relations": {
+   "correct": 93,
+   "n": 174,
+   "accuracy": 0.5344827586206896
+  },
+  "security_study": {
+   "correct": 84,
+   "n": 135,
+   "accuracy": 0.6222222222222222
+  },
+  "sociology": {
+   "correct": 123,
+   "n": 226,
+   "accuracy": 0.5442477876106194
+  },
+  "sports_science": {
+   "correct": 82,
+   "n": 165,
+   "accuracy": 0.49696969696969695
+  },
+  "traditional_chinese_medicine": {
+   "correct": 92,
+   "n": 185,
+   "accuracy": 0.4972972972972973
+  },
+  "virology": {
+   "correct": 84,
+   "n": 169,
+   "accuracy": 0.4970414201183432
+  },
+  "world_history": {
+   "correct": 98,
+   "n": 161,
+   "accuracy": 0.6086956521739131
+  },
+  "world_religions": {
+   "correct": 107,
+   "n": 160,
+   "accuracy": 0.66875
+  }
+ }
+}

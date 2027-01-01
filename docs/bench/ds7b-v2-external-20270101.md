@@ -1,5 +1,7 @@
 # 陈深-chat-7B v2 外部小卷（2027-01-01）
 
+> **2027-01-02 更新**：已在 **bf16 无损合并版** 上重跑官方**全量**：CMMLU 5,724/11,582 = 49.42%、GSM8K 658/1,319 = 49.89%、IFEval strict 187/541 = 34.57% / loose 199/541 = 36.78%。见 [ds7b-v2-external-full-20270102.md](ds7b-v2-external-full-20270102.md)。本页保留 Q4_K_M 小卷记录。
+
 > 对象：**陈深-chat-7B v2**（DeepSeek-LLM-7B-Chat + v2 数据 LoRA，merged）。三卷：**CMMLU-150 / GSM8K-100 / IFEval-150**，均为官方固定小样本子集（与 1.5B 线同一份数据，`docs/bench/external_small/`）。
 > 运行：002 A800 80GB；**Q4_K_M GGUF**（已发布的 `chenshen-chat7b-v2-Q4_K_M.gguf`）+ llama.cpp `llama-server`（vendor 0.3.38，build f5e6915），`-ngl 99 -c 4096 -t 8 --cache-type-k q8_0 --cache-type-v q8_0`；chat 模板 `User: {q}\n\nAssistant:`，`temperature=0`、单样本 greedy。
 > 说明：这三卷是在 **Q4_K_M（发布用的 GGUF）** 上跑的，不是 bf16 merged；并且与 1.5B 的 V42b 训练共享同一块 GPU（当时 decode ≈ 29 tok/s）。卡上的 610 / WMT23 数字是 bf16 merged，两批口径不同，不要混比。

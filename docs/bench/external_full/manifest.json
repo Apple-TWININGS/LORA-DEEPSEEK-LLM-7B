@@ -1,0 +1,27 @@
+{
+ "date": "2027-01-02",
+ "note": "Full official sets; prompt formats identical to the 2026-12-29 small panels (150/100/150) and verified as supersets of them.",
+ "cmmlu": {
+  "n": 11582,
+  "subjects": 67,
+  "source": "CMMLU v1.0.1 official test (67 subjects)",
+  "source_zip": "cmmlu_v1_0_1.zip",
+  "source_zip_sha256": "22ecf70b28bef447ee7d8aa5fe144f56996762f901a8537b03b7693773c672a6",
+  "file": "cmmlu_full.jsonl",
+  "sha256": "8fa04c3d989dce319ef1ce11b87c4444e3fc72006f8a54cc0a06f6a29e214782"
+ },
+ "gsm8k": {
+  "n": 1319,
+  "source": "openai/gsm8k official test (gsm8k_test.jsonl)",
+  "source_sha256": "3730d312f6e3440559ace48831e51066acaca737f6eabec99bccb9e4b3c39d14",
+  "file": "gsm8k_full.jsonl",
+  "sha256": "e097ad3bdf1df9f711bb66481bb54970124a50913986b2e4eedcf2a2f9816b10"
+ },
+ "ifeval": {
+  "n": 541,
+  "source": "google-research instruction_following_eval input_data.jsonl",
+  "source_sha256": "67ffeee0fcb87c317c5b08a2de85557b4a7e96ada6178aa645b4954fe4b53d49",
+  "file": "ifeval_full.jsonl",
+  "sha256": "ff0d061fa674de75acc8ec89f2ca64301a29bd2cea5971e5924b451a4912eb9c"
+ }
+}

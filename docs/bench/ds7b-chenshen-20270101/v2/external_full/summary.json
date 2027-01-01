@@ -1,0 +1,69 @@
+{
+ "model": "ChenShen chat v2 (DeepSeek-LLM-7B-Chat + v2 LoRA, bf16 lossless merged)",
+ "date": "2027-01-02",
+ "condition": {
+  "weights": "merged_chat_v2 (HF WILL-GSL/ChenShen-7B; 3 safetensors shards, 13.8 GB); bf16; lossless merge (5 sampled tensor SHA-256 match training-host merged checkpoint)",
+  "runtime": "002 A800 80GB, transformers 5.17.0 + torch 2.8.0+cu128, AutoModelForCausalLM, greedy (do_sample=False), no sampling",
+  "prompt": "model chat template: BOS + \"User: {prompt}\\n\\nAssistant:\"; raw tokenizers.Tokenizer (BOS 100000, EOS 100001)",
+  "batching": "CMMLU batch 96, GSM8K batch 64, IFEval grouped by adaptive budget batch 32; left padding",
+  "wall": "load 3 s; CMMLU 143 s; GSM8K 233 s; IFEval 331 s"
+ },
+ "cmmlu_full": {
+  "n": 11582,
+  "subjects": 67,
+  "correct_first_letter": 5724,
+  "accuracy_first_letter": 0.494215,
+  "correct_robust_regex": 5723,
+  "accuracy_robust_regex": 0.494129,
+  "note": "primary = first standalone A-D letter; robust regex differs on 1 item (cmmlu::jurisprudence::231)",
+  "file": "chenshen_chat_v2_bf16_cmmlu_full.jsonl"
+ },
+ "gsm8k_full": {
+  "n": 1319,
+  "correct": 658,
+  "accuracy": 0.498863,
+  "mean_new_tokens": 102.5,
+  "file": "chenshen_chat_v2_bf16_gsm8k_full.jsonl"
+ },
+ "ifeval_full": {
+  "n": 541,
+  "strict": {
+   "correct": 187,
+   "accuracy": 0.345656,
+   "instruction_correct": 388,
+   "instruction_total": 834,
+   "instruction_accuracy": 0.465228
+  },
+  "loose": {
+   "correct": 199,
+   "accuracy": 0.367837,
+   "instruction_correct": 403,
+   "instruction_total": 834,
+   "instruction_accuracy": 0.483213
+  },
+  "file": "chenshen_chat_v2_bf16_ifeval_full.jsonl",
+  "evaluator": "google-research instruction_following_eval (official), local scoring"
+ },
+ "earlier_q4_small_panels": {
+  "date": "2027-01-01",
+  "weights": "Q4_K_M GGUF via llama.cpp server; not bf16",
+  "cmmlu_150": {
+   "correct": 68,
+   "n": 150,
+   "accuracy": 0.4533
+  },
+  "gsm8k_100": {
+   "correct": 46,
+   "n": 100,
+   "accuracy": 0.46
+  },
+  "ifeval_150": {
+   "strict": 50,
+   "loose": 52,
+   "n": 150,
+   "strict_accuracy": 0.3333,
+   "loose_accuracy": 0.3467
+  },
+  "report": "docs/bench/ds7b-v2-external-20270101.md"
+ }
+}

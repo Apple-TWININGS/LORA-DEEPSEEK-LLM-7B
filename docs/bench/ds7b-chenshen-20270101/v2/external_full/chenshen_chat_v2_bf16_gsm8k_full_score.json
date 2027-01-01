@@ -1,0 +1,8 @@
+{
+ "name": "chenshen_chat_v2_bf16",
+ "condition": "bf16 lossless merged; chat template; greedy; GSM8K test full 1,319; max_new 320; last-number",
+ "n": 1319,
+ "correct": 658,
+ "accuracy": 0.4988627748294162,
+ "mean_new_tokens": 102.52084912812737
+}
