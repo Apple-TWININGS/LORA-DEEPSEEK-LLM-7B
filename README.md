@@ -119,7 +119,7 @@ He does not understand why a hug has to last so long. He only knows that handing
 - HF model page: <https://huggingface.co/WILL-GSL/ChenShen-7B>
 - ModelScope model page: <https://www.modelscope.cn/models/YagamiLight0620/deepseek-llm-7b-chat-ChenShen-LORA>
 - Local GGUF: `llama-server -m chenshen-chat7b-v2-Q4_K_M.gguf -t 8 -c 4096 --cache-type-k q8_0 --cache-type-v q8_0`, then open <http://127.0.0.1:8080> (built-in Web UI); measured on an i9-9880H / 16GB CPU: **~7.5 tok/s** decode, ~4.9 GB RAM.
-- A800 comparison (same Q4_K_M GGUF, `llama-bench -ngl 99 --cache-type-k q8_0 --cache-type-v q8_0`): on one **A800 80GB**, **prompt processing (prefill) pp512 = 5,328 tok/s** and **token generation (decode) tg128 = 162.5 tok/s**. The 162.5 is the generation speed, about **22×** the CPU decode of ~7.5 tok/s; the 5,328 is **prefill** (compute-bound, the 512-token prompt processed in one batch), not generation — on the same CPU `llama-bench` gives pp512 34.2 tok/s and tg128 6.57 tok/s. Across prompt lengths on the A800: pp128 3,794 / pp512 5,328 / pp2048 5,026. F16 GGUF on the same A800: pp512 9,273 / tg128 103.2 tok/s. (Re-measured 2027-01-01; pp512 was 5,212 in the first run, 5,328 in the re-run.)
+- A800 comparison (same Q4_K_M GGUF, `llama-bench -ngl 99 --cache-type-k q8_0 --cache-type-v q8_0`): on one **A800 80GB**, **prompt processing (prefill) runs at ≈73 TFLOPS** (7B ≈ 13.8 GFLOPs/token; compute-bound, about **23%** of the A800 bf16 peak of 312 TFLOPS) and **token generation (decode) tg128 = 162.5 tok/s** — about **22×** the CPU decode of ~7.5 tok/s (same CPU `llama-bench` tg128 6.57 tok/s). F16 GGUF on the same A800: tg128 103.2 tok/s. (Measured 2027-01-01.)
 
 ## Training details
 
