@@ -72,10 +72,10 @@
 ## 6. 610-v1 全量评测（2027-01-01 03:40–03:55；15553 GPU 与 0.8B CPT 并行）
 
 - 设置：610-v1（v3 285 去 agent + tool 125 + supp 200），`问：{q}\n答：`，greedy，max_new=max_tok 或 96；
-  与其它臂同 bench、同判分（judge_v5 L0 / judge_v5_strict / LLM 0/1）。耗时 801s（610 题）。
-- 答卷与 LLM 判定：`ds7b_chenshen_610v1.jsonl`、`llm_ds7b_chenshen_610v1.json`（本目录）。
+  与其它臂同 bench、同判分（judge_v5 L0 / judge_v5_strict / V4 Flash 0/1）。耗时 801s（610 题）。
+- 答卷与 V4 Flash 判定：`ds7b_chenshen_610v1.jsonl`、`llm_ds7b_chenshen_610v1.json`（本目录）。
 
-| 臂 | L0 judge_v5 | strict | LLM 0/1 |
+| 臂 | L0 judge_v5 | strict | V4 Flash 0/1 |
 |---|---:|---:|---:|
 | 500M S16 | 104 | 82 | 26 |
 | 500M S16+50M CPT dense | 151 | 131 | 50 |
@@ -97,7 +97,7 @@
   2. 22k 小综合里 `v5_replay` 等来自 SFT-10.2 池（训练 1.5B base 的同一池）；本子集没有单独再做 610 泄漏筛查，
      408 可能含少量题面邻近样本；对外说"7B 比 1.5B 强"没问题，"7B 泛化强"需再查泄漏。
   3. 610-v1 与 v3en 不同；v3en / WMT23 / HardBench v1 的补测见 §8。
-  4. LLM 0/1（415）> 规则 L0（408）：7B 的回答更长更顺，规则关键词反而不如语义判友好；两种口径都远高于 1.5B。
+  4. V4 Flash 0/1（415）> 规则 L0（408）：7B 的回答更长更顺，规则关键词反而不如语义判友好；两种口径都远高于 1.5B。
 
 ## 7. 老姚保温杯（网页 DeepSeek 点题）
 

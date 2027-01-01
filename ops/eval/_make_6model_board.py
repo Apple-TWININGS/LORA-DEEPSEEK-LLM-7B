@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """生成 610-v1 语义口径的 6 模型小榜柱状图 + 分维热力图（2027-01-01）。
 
-数据来源（大模型锚点按大榜语义登记，本模型用 DeepSeek LLM 0/1 严判）：
+数据来源（大模型锚点按大榜语义登记，本模型用 DeepSeek V4 Flash 严判）：
 - DeepSeek-Flash 589：docs/bench/board_merged.json，judge semantic-gpt6-luna（GPT-6-Luna 交叉判）
 - DeepSeek-v4-pro 587：docs/bench/board_merged.json（2027-01-01 重判）
 - DeepSeek-V3.2 548：本轮 OpenRouter 同协议答卷 + ops/eval/_judge610_v1_llm.py（0/1 严判）
@@ -76,7 +76,7 @@ def make_bar():
              fontproperties=FP, fontsize=11.5, color="#64748B")
     fig.text(0.062, 0.075, "大模型锚点按大榜语义登记：Flash 589（GPT-6-Luna 交叉判）· v4-pro 587（2027-01-01 重判）· R1-7B 425（思考模式）",
              fontproperties=FP, fontsize=8.8, color="#64748B")
-    fig.text(0.062, 0.036, "本模型 chat / base 与 V3.2 为 DeepSeek LLM 0/1 严判（部分对算 0）；裁判不同，如实标注",
+    fig.text(0.062, 0.036, "本模型 chat / base 与 V3.2 为 DeepSeek V4 Flash 严判（部分对算 0）；裁判不同，如实标注",
              fontproperties=FP, fontsize=8.8, color="#64748B")
     plt.subplots_adjust(left=0.285, right=0.985, top=0.80, bottom=0.20)
     out = OUT / "board610-lora-6models.png"
@@ -122,7 +122,7 @@ def make_heatmap():
     fig.text(0.032, 0.945, "610-v1 分维热力图 · DeepSeek 系 6 模型", fontproperties=FPB, fontsize=22, color="#0F172A")
     fig.text(0.032, 0.888, "语义分 · 单元格 = 答对题数，列标题为分母 · 颜色越绿正确率越高 · 内部诊断卷，非第三方榜单",
              fontproperties=FP, fontsize=11, color="#64748B")
-    fig.text(0.032, 0.040, "Flash = GPT-6-Luna 交叉判（589）· v4-pro = 大榜 2027-01-01 重判（587）· R1-7B = 思考模式（425）· V3.2 / chat / base = DeepSeek LLM 0/1 严判；裁判不同，如实标注",
+    fig.text(0.032, 0.040, "Flash = GPT-6-Luna 交叉判（589）· v4-pro = 大榜 2027-01-01 重判（587）· R1-7B = 思考模式（425）· V3.2 / chat / base = DeepSeek V4 Flash 严判；裁判不同，如实标注",
              fontproperties=FP, fontsize=8.8, color="#64748B")
     plt.subplots_adjust(left=0.145, right=0.985, top=0.80, bottom=0.17)
     out = OUT / "board610-lora-6models-dims.png"

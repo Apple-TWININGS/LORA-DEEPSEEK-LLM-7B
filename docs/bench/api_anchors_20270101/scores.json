@@ -2,7 +2,7 @@
   "date": "2027-01-01",
   "bench": "610-v1",
   "primary_rubric": "语义",
-  "note": "内部诊断卷，非第三方榜单。大模型锚点按大榜语义登记；本模型 chat/base 与 V3.2 为 DeepSeek LLM 0/1 严判（部分对算 0）；裁判不同，如实标注。规则分仅作参考。",
+  "note": "内部诊断卷，非第三方榜单。大模型锚点按大榜语义登记；本模型 chat/base 与 V3.2 为 DeepSeek V4 Flash 严判（部分对算 0）；裁判不同，如实标注。规则分仅作参考。",
   "semantic": {
     "DeepSeek-Flash": {
       "total": 589, "n": 610, "judge": "semantic-gpt6-luna（GPT-6-Luna 交叉判）",
@@ -13,13 +13,13 @@
       "source": "main repo docs/bench/board_merged.json", "rule_total": 520
     },
     "DeepSeek-V3.2": {
-      "total": 548, "n": 610, "rate": 89.8, "judge": "DeepSeek LLM 0/1 严判",
+      "total": 548, "n": 610, "rate": 89.8, "judge": "DeepSeek V4 Flash 严判",
       "model": "deepseek/deepseek-v3.2", "rule_total": 459,
       "source": "OpenRouter 同协议补测（问：…答：, temp 0, max_tok<=256, no system）",
       "answers": "dsv32_610v1.jsonl", "semantic_items": "sem_dsv32_610v1.jsonl"
     },
     "陈深-chat-7B v2": {
-      "total": 456, "n": 610, "judge": "DeepSeek LLM 0/1 严判", "rule_total": 443,
+      "total": 456, "n": 610, "judge": "DeepSeek V4 Flash 严判", "rule_total": 443,
       "semantic_items": "sem_ds7b_chat_v2_610v1.jsonl"
     },
     "R1-7B": {
@@ -28,7 +28,7 @@
       "source": "main repo _release_pack/Laniakea-1.5B-review-20261210/bench/build_board_small.py LEGACY_DIMS"
     },
     "陈深-base-7B v2": {
-      "total": 410, "n": 610, "judge": "DeepSeek LLM 0/1 严判", "rule_total": 410,
+      "total": 410, "n": 610, "judge": "DeepSeek V4 Flash 严判", "rule_total": 410,
       "semantic_items": "sem_ds7b_base_v2_610v1.jsonl"
     }
   }
