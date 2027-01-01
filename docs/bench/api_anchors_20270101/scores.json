@@ -1,33 +1,35 @@
 {
   "date": "2027-01-01",
-  "bench": "610-v1 (v3 minus agent + tool_125 + supp_200)",
-  "judge": "v5.6+patch+key1123b",
-  "note": "内部诊断卷，非第三方榜单；API 锚点不混用其它判据。",
-  "anchors": {
-    "DeepSeek-V3.2": {
-      "model": "deepseek/deepseek-v3.2",
-      "total": 459,
-      "n": 610,
-      "rate": 75.2,
-      "source": "OpenRouter 同协议补测（问：…答：, temp 0, max_tok<=256, no system）",
-      "answers": "dsv32_610v1.jsonl"
+  "bench": "610-v1",
+  "primary_rubric": "语义",
+  "note": "内部诊断卷，非第三方榜单。大模型锚点按大榜语义登记；本模型 chat/base 与 V3.2 为 DeepSeek LLM 0/1 严判（部分对算 0）；裁判不同，如实标注。规则分仅作参考。",
+  "semantic": {
+    "DeepSeek-Flash": {
+      "total": 589, "n": 610, "judge": "semantic-gpt6-luna（GPT-6-Luna 交叉判）",
+      "source": "main repo docs/bench/board_merged.json", "rule_total": 530
     },
     "DeepSeek-v4-pro": {
-      "total": 520,
-      "n": 610,
-      "rate": 85.2,
-      "source": "docs/bench/board610.json"
+      "total": 587, "n": 610, "judge": "大榜语义（2027-01-01 重判）",
+      "source": "main repo docs/bench/board_merged.json", "rule_total": 520
     },
-    "DeepSeek-Flash": {
-      "rule_total": 530,
-      "source": "board_merged judge_note：规则 530；GPT 交叉判 589 不在本口径"
+    "DeepSeek-V3.2": {
+      "total": 548, "n": 610, "rate": 89.8, "judge": "DeepSeek LLM 0/1 严判",
+      "model": "deepseek/deepseek-v3.2", "rule_total": 459,
+      "source": "OpenRouter 同协议补测（问：…答：, temp 0, max_tok<=256, no system）",
+      "answers": "dsv32_610v1.jsonl", "semantic_items": "sem_dsv32_610v1.jsonl"
+    },
+    "陈深-chat-7B v2": {
+      "total": 456, "n": 610, "judge": "DeepSeek LLM 0/1 严判", "rule_total": 443,
+      "semantic_items": "sem_ds7b_chat_v2_610v1.jsonl"
     },
     "R1-7B": {
-      "model": "R1-Distill-7B",
-      "total": 244,
-      "n": 610,
-      "rate": 40.0,
-      "source": "docs/bench/board610.json"
+      "model": "R1-Distill-7B", "total": 425, "n": 610,
+      "judge": "思考模式（4096 预算）语义", "rule_total": 244,
+      "source": "main repo _release_pack/Laniakea-1.5B-review-20261210/bench/build_board_small.py LEGACY_DIMS"
+    },
+    "陈深-base-7B v2": {
+      "total": 410, "n": 610, "judge": "DeepSeek LLM 0/1 严判", "rule_total": 410,
+      "semantic_items": "sem_ds7b_base_v2_610v1.jsonl"
     }
   }
 }
