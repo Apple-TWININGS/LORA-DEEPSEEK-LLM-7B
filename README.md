@@ -79,6 +79,8 @@ llama-server -m chenshen-chat7b-v2-Q4_K_M.gguf -t 8 -c 4096 \
 # 浏览器打开 http://127.0.0.1:8080
 ```
 
+本机实测（i9-9880H / 16GB / `-t 8`）：生成 ~7.5 tok/s、prompt 处理 ~25 tok/s，`你是谁？` 39 tokens 约 5 秒，加载后内存约 4.9GB。
+
 导出流程（脚本 / 记录都在 `ops/sft/`）：
 
 1. `_convert_ds7b_adapter_to_peft.py`：原始 `.pt` → PEFT（`--adapter ... --base-model deepseek-ai/deepseek-llm-7b-chat --out <dir>`）。

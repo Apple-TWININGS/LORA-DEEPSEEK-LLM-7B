@@ -2,9 +2,7 @@
 license: other
 license_name: deepseek
 license_link: https://github.com/deepseek-ai/DeepSeek-LLM/blob/main/LICENSE-MODEL
-base_model:
-  - deepseek-ai/deepseek-llm-7b-base
-  - deepseek-ai/deepseek-llm-7b-chat
+base_model: deepseek-ai/deepseek-llm-7b-chat
 language:
   - zh
   - en
@@ -79,7 +77,7 @@ llama-server -m chenshen-chat7b-v2-Q4_K_M.gguf -t 8 -c 4096 \
 打开 **http://127.0.0.1:8080** 即可使用 llama-server 自带的 Web 聊天页。GGUF 内已包含 chat template（`User: …` / `Assistant: …`）。
 
 - 规模：Q4_K_M 约 4.22GB（3.93 GiB，4.88 BPW；sha256 `ef4ff78e3cacdd23e40a0a98ee6456b85003539cc595dcc233b2b84e65433f3c`）；30 层、32 个 KV 头（不是 GQA），4k 上下文 + q8 KV cache 约 1–2GB。16GB 内存的纯 CPU 机器可以跑；4GB 显存装不下整个模型，建议纯 CPU（`-t 8` 用物理核）。
-- 速度参考：i9-9880H 级别 CPU 约 3–4.5 tok/s（实际取决于内存带宽与上下文长度）。
+- 本机实测（i9-9880H / 16GB / `-t 8` / 4k ctx + q8_0 KV）：**生成 ~7.5 tok/s**、prompt 处理 ~25 tok/s；`你是谁？` 39 tokens 约 5 秒；加载后内存占用约 4.9GB。
 - 也可以用 Ollama 的 `Modelfile`：`FROM ./chenshen-chat7b-v2-Q4_K_M.gguf`。
 - 也可以直接调 OpenAI 兼容接口：`POST http://127.0.0.1:8080/v1/chat/completions`，`messages` 用 `user` / `assistant` 角色。
 

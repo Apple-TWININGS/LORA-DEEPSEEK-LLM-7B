@@ -74,6 +74,8 @@ llama-server.exe -m chenshen-chat7b-v2-Q4_K_M.gguf --alias chenshen-7b -t 8 -c 4
 
 Windows CPU 构建用 llama.cpp 官方 `b13880 / llama-b13880-bin-win-cpu-x64.zip`；浏览器开 `http://127.0.0.1:8080` 是自带 Web 聊天页。
 
+本机实测（i9-9880H / 16GB / `-t 8` / `-c 4096` / q8_0 KV）：生成 ~7.5 tok/s、prompt 处理 ~25 tok/s；`你是谁？` 39 tokens / 5.0s；生成后 working set 约 4.9GB。Web UI 对浏览器（Accept-Encoding: gzip）返回 200；纯 `curl` 默认不带 gzip 会看到 415 “gzip is not supported by this browser”，加 `--compressed` 即可。
+
 ## 产物位置
 
 - 002：`/root/autodl-tmp/models/chenshen-chat7b-v2-f16.gguf`、`/root/autodl-tmp/models/chenshen-chat7b-v2-Q4_K_M.gguf`、`/root/autodl-tmp/models/ds7b_chat_v2_merged/`。
