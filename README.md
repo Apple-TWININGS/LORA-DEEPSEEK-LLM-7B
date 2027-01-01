@@ -5,7 +5,7 @@ chat v2：**610-v1 L0 443 / 610**，**610-v3en 460 / 610**。
 
 ![610 小榜](docs/assets/board610-lora-6models.png)
 
-> 610 是内部诊断卷，不是第三方榜单；同 bench / judge v5.6+patch。V3.2 459 为本轮 OpenRouter 同协议补测；Flash / v4-pro / R1-7B 取 board610（Flash 为规则 530，其 GPT 交叉判 589 不在本口径）。
+> 610 是内部诊断卷，不是第三方榜单；同 bench / judge v5.6+patch。V3.2 459 为本轮 OpenRouter 同协议补测；v4-pro 520 / R1-7B 244 取 board610；Flash 530 为规则判（board_merged，其 GPT 交叉判 589 不在本口径）。
 
 ## 下载
 
