@@ -1,0 +1,33 @@
+{
+  "date": "2027-01-01",
+  "bench": "610-v1 (v3 minus agent + tool_125 + supp_200)",
+  "judge": "v5.6+patch+key1123b",
+  "note": "内部诊断卷，非第三方榜单；API 锚点不混用其它判据。",
+  "anchors": {
+    "DeepSeek-V3.2": {
+      "model": "deepseek/deepseek-v3.2",
+      "total": 459,
+      "n": 610,
+      "rate": 75.2,
+      "source": "OpenRouter 同协议补测（问：…答：, temp 0, max_tok<=256, no system）",
+      "answers": "dsv32_610v1.jsonl"
+    },
+    "DeepSeek-v4-pro": {
+      "total": 520,
+      "n": 610,
+      "rate": 85.2,
+      "source": "docs/bench/board610.json"
+    },
+    "DeepSeek-Flash": {
+      "rule_total": 530,
+      "source": "board_merged judge_note：规则 530；GPT 交叉判 589 不在本口径"
+    },
+    "R1-7B": {
+      "model": "R1-Distill-7B",
+      "total": 244,
+      "n": 610,
+      "rate": 40.0,
+      "source": "docs/bench/board610.json"
+    }
+  }
+}
