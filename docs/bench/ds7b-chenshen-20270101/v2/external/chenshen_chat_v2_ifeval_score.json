@@ -1,0 +1,8 @@
+{
+  "name": "chenshen_chat_v2",
+  "ifeval": {
+    "strict": 0.3333,
+    "loose": 0.3467,
+    "n": 150
+  }
+}

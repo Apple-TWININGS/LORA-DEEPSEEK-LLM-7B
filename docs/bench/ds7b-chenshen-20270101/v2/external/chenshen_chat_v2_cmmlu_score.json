@@ -1,0 +1,7 @@
+{
+  "name": "chenshen_chat_v2",
+  "cmmlu": {
+    "accuracy": 0.4533,
+    "n": 150
+  }
+}

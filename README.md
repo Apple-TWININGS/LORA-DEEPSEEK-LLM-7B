@@ -109,14 +109,16 @@ He does not understand why a hug has to last so long. He only knows that handing
 | Model | Link |
 |---|---|
 | **This model · PEFT LoRA (chat v2)** | [Hugging Face · adapters/chat_v2](https://huggingface.co/WILL-GSL/ChenShen-7B/tree/main/adapters/chat_v2) |
-| **This model · GGUF Q4_K_M** | [Hugging Face · chenshen-chat7b-v2-Q4_K_M.gguf](https://huggingface.co/WILL-GSL/ChenShen-7B/blob/main/gguf/chenshen-chat7b-v2-Q4_K_M.gguf) (4.22 GB, runs as-is) |
+| **This model · GGUF Q4_K_M** | [Hugging Face · chenshen-chat7b-v2-Q4_K_M.gguf](https://huggingface.co/WILL-GSL/ChenShen-7B/blob/main/gguf/chenshen-chat7b-v2-Q4_K_M.gguf) (4.22 GB, runs as-is; 4-bit for CPU) |
+| **This model · lossless full model (bf16 merged)** | [Hugging Face · merged_chat_v2](https://huggingface.co/WILL-GSL/ChenShen-7B/tree/main/merged_chat_v2) (DeepSeek-LLM-7B-Chat + chat v2 LoRA merged; 3 safetensors shards, 13.8 GB; `LlamaForCausalLM`) |
 | **Base: DeepSeek-LLM-7B-Chat** | [Hugging Face](https://huggingface.co/deepseek-ai/deepseek-llm-7b-chat) · [ModelScope](https://www.modelscope.cn/models/deepseek-ai/deepseek-llm-7b-chat) |
 | Base (control): DeepSeek-LLM-7B-Base | [Hugging Face](https://huggingface.co/deepseek-ai/deepseek-llm-7b-base) · [ModelScope](https://www.modelscope.cn/models/deepseek-ai/deepseek-llm-7b-base) |
 
 - base v2 is the control arm; its weights are not on Hugging Face.
+- `merged_chat_v2/` is the **lossless** full model: base + LoRA merged in bf16, same weights as the training-host merged checkpoint (SHA-256 of 5 sampled tensors — embed_tokens, layers 0/15/29, lm_head — matches; no 4-bit loss). Load with `AutoModelForCausalLM.from_pretrained("WILL-GSL/ChenShen-7B", subfolder="merged_chat_v2")`; for Chinese use the raw `tokenizers.Tokenizer.from_file(tokenizer.json)` (see the tokenizer note below). The F16 GGUF (`chenshen-chat7b-v2-f16.gguf`, 12.87 GiB) exists on the training host but is not uploaded; Q4_K_M is the GGUF release.
 - HF model page: <https://huggingface.co/WILL-GSL/ChenShen-7B>
 - Local GGUF: `llama-server -m chenshen-chat7b-v2-Q4_K_M.gguf -t 8 -c 4096 --cache-type-k q8_0 --cache-type-v q8_0`, then open <http://127.0.0.1:8080> (built-in Web UI); measured on an i9-9880H / 16GB CPU: **~7.5 tok/s** decode, ~4.9 GB RAM.
-- A800 comparison (same Q4_K_M GGUF, llama-bench: `-ngl 99 --cache-type-k q8_0 --cache-type-v q8_0`, 512-token prompt, 128-token decode): on one **A800 80GB**, **pp512 5,212 tok/s, tg128 162.4 tok/s** — about **22×** the CPU decode speed (measured 2027-01-01). The same A800 with the F16 GGUF measures pp512 9,273 / tg128 103.2 tok/s.
+- A800 comparison (same Q4_K_M GGUF, `llama-bench -ngl 99 --cache-type-k q8_0 --cache-type-v q8_0`): on one **A800 80GB**, **prompt processing (prefill) pp512 = 5,328 tok/s** and **token generation (decode) tg128 = 162.5 tok/s**. The 162.5 is the generation speed, about **22×** the CPU decode of ~7.5 tok/s; the 5,328 is **prefill** (compute-bound, the 512-token prompt processed in one batch), not generation — on the same CPU `llama-bench` gives pp512 34.2 tok/s and tg128 6.57 tok/s. Across prompt lengths on the A800: pp128 3,794 / pp512 5,328 / pp2048 5,026. F16 GGUF on the same A800: pp512 9,273 / tg128 103.2 tok/s. (Re-measured 2027-01-01; pp512 was 5,212 in the first run, 5,328 in the re-run.)
 
 ## Training details
 
@@ -138,11 +140,13 @@ He does not understand why a hug has to last so long. He only knows that handing
 - 610-v1 three rulers: chat v2 rule 443 / strict 433 / **semantic V4 Flash 456**; base v2 410 / 400 / 410. Same ruler: V3.2 459, Flash 530, v4-pro 520, R1-7B 244.
 - 610-v3en: chat v2 **460 / 610**.
 - WMT23 (zh↔en, 100 sentences each, COMET-22): chat v2 **0.8093** (en→zh 0.8323 / zh→en 0.7862).
+- External small panels (2027-01-01, **Q4_K_M GGUF**, llama.cpp server, chat template, greedy): **CMMLU-150 68/150 (45.3%)**; **GSM8K-100 46/100**; **IFEval-150 strict 50/150 (33.3%) / loose 52/150 (34.7%)**. Details: `docs/bench/ds7b-v2-external-20270101.md`.
 
 ## Reproduce / layout
 
 - Training: `ops/sft/_ds7b_lora_sft_v2.py`; PEFT/merge: `_convert_ds7b_adapter_to_peft.py` → `_merge_ds7b_lora.py`.
 - GGUF: `_export_ds7b_gguf.md` (llama.cpp f16 → Q4_K_M); evaluation: `ops/eval/`; chat page: `ops/chat/`.
+- External panels: `docs/bench/ds7b-v2-external-20270101.md` (runner: `ops/eval/_ds7b_external_eval.py`);
 - Full record: `docs/bench/ds7b-v2-20270101.md` (earlier v1 record: `docs/bench/ds7b-chenshen-20270101.md`); V3.2 answers and per-item semantic scores: `docs/bench/api_anchors_20270101/`; chart data and script: `ops/eval/_make_6model_board.py`.
 
 ## License / notes

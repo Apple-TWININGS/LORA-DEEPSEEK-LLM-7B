@@ -1,0 +1,150 @@
+{"id": "cmmlu::clinical_knowledge::30", "subject": "clinical_knowledge", "gold": "B", "pred": "B", "ok": true, "response": " B. 左下肢深静脉血栓"}
+{"id": "cmmlu::genetics::91", "subject": "genetics", "gold": "D", "pred": "B", "ok": false, "response": " B"}
+{"id": "cmmlu::professional_medicine::202", "subject": "professional_medicine", "gold": "A", "pred": "A", "ok": true, "response": " A. 敌鼠钠"}
+{"id": "cmmlu::anatomy::136", "subject": "anatomy", "gold": "B", "pred": "C", "ok": false, "response": " C"}
+{"id": "cmmlu::conceptual_physics::138", "subject": "conceptual_physics", "gold": "B", "pred": "B", "ok": true, "response": " B"}
+{"id": "cmmlu::high_school_politics::142", "subject": "high_school_politics", "gold": "A", "pred": "A", "ok": true, "response": " A"}
+{"id": "cmmlu::college_mathematics::38", "subject": "college_mathematics", "gold": "C", "pred": "C", "ok": true, "response": " C"}
+{"id": "cmmlu::clinical_knowledge::68", "subject": "clinical_knowledge", "gold": "B", "pred": "A", "ok": false, "response": " A. 骨样骨瘤"}
+{"id": "cmmlu::astronomy::127", "subject": "astronomy", "gold": "B", "pred": "A", "ok": false, "response": " A. 70°"}
+{"id": "cmmlu::elementary_chinese::66", "subject": "elementary_chinese", "gold": "D", "pred": "A", "ok": false, "response": " A"}
+{"id": "cmmlu::construction_project_management::34", "subject": "construction_project_management", "gold": "C", "pred": "C", "ok": true, "response": " C"}
+{"id": "cmmlu::chinese_history::266", "subject": "chinese_history", "gold": "C", "pred": "A", "ok": false, "response": " A"}
+{"id": "cmmlu::college_education::1", "subject": "college_education", "gold": "B", "pred": "A", "ok": false, "response": " A"}
+{"id": "cmmlu::economics::117", "subject": "economics", "gold": "B", "pred": "B", "ok": true, "response": " B"}
+{"id": "cmmlu::chinese_literature::83", "subject": "chinese_literature", "gold": "C", "pred": "C", "ok": true, "response": " C"}
+{"id": "cmmlu::professional_accounting::8", "subject": "professional_accounting", "gold": "B", "pred": "B", "ok": true, "response": " B"}
+{"id": "cmmlu::astronomy::141", "subject": "astronomy", "gold": "C", "pred": "C", "ok": true, "response": " C. 虞喜"}
+{"id": "cmmlu::anatomy::70", "subject": "anatomy", "gold": "B", "pred": "B", "ok": true, "response": " B"}
+{"id": "cmmlu::human_sexuality::69", "subject": "human_sexuality", "gold": "C", "pred": "C", "ok": true, "response": " C. 最佳匹配期"}
+{"id": "cmmlu::high_school_mathematics::118", "subject": "high_school_mathematics", "gold": "A", "pred": "A", "ok": true, "response": " A"}
+{"id": "cmmlu::electrical_engineering::66", "subject": "electrical_engineering", "gold": "D", "pred": "A", "ok": false, "response": " A. 压降小"}
+{"id": "cmmlu::world_history::28", "subject": "world_history", "gold": "D", "pred": "B", "ok": false, "response": " B"}
+{"id": "cmmlu::agronomy::140", "subject": "agronomy", "gold": "D", "pred": "C", "ok": false, "response": " C. 防治传染病"}
+{"id": "cmmlu::management::85", "subject": "management", "gold": "C", "pred": "C", "ok": true, "response": " C"}
+{"id": "cmmlu::college_law::30", "subject": "college_law", "gold": "D", "pred": "A", "ok": false, "response": " A. 构成强奸罪"}
+{"id": "cmmlu::computer_science::12", "subject": "computer_science", "gold": "C", "pred": "B", "ok": false, "response": " B"}
+{"id": "cmmlu::professional_law::84", "subject": "professional_law", "gold": "A", "pred": "A", "ok": true, "response": " A. 诈骗罪"}
+{"id": "cmmlu::sociology::132", "subject": "sociology", "gold": "C", "pred": "A", "ok": false, "response": " A. 中国社会学社"}
+{"id": "cmmlu::conceptual_physics::122", "subject": "conceptual_physics", "gold": "A", "pred": "C", "ok": false, "response": " C"}
+{"id": "cmmlu::high_school_biology::45", "subject": "high_school_biology", "gold": "B", "pred": "A", "ok": false, "response": " A"}
+{"id": "cmmlu::world_history::50", "subject": "world_history", "gold": "A", "pred": "A", "ok": true, "response": " A. 实行农业生产关系改造"}
+{"id": "cmmlu::college_engineering_hydrology::12", "subject": "college_engineering_hydrology", "gold": "D", "pred": "A", "ok": false, "response": " A"}
+{"id": "cmmlu::logical::100", "subject": "logical", "gold": "A", "pred": "A", "ok": true, "response": " A. 直言命题运算论证"}
+{"id": "cmmlu::philosophy::45", "subject": "philosophy", "gold": "B", "pred": "B", "ok": true, "response": " B. 一种与对任何有序"}
+{"id": "cmmlu::professional_medicine::244", "subject": "professional_medicine", "gold": "D", "pred": "A", "ok": false, "response": " A. 房室延搁"}
+{"id": "cmmlu::high_school_politics::4", "subject": "high_school_politics", "gold": "C", "pred": "B", "ok": false, "response": " B"}
+{"id": "cmmlu::world_history::121", "subject": "world_history", "gold": "D", "pred": "C", "ok": false, "response": " C"}
+{"id": "cmmlu::education::46", "subject": "education", "gold": "C", "pred": "A", "ok": false, "response": " A. 观察法"}
+{"id": "cmmlu::chinese_literature::168", "subject": "chinese_literature", "gold": "D", "pred": "C", "ok": false, "response": " C"}
+{"id": "cmmlu::college_engineering_hydrology::65", "subject": "college_engineering_hydrology", "gold": "C", "pred": "B", "ok": false, "response": " B. 双曲函数曲线"}
+{"id": "cmmlu::chinese_foreign_policy::18", "subject": "chinese_foreign_policy", "gold": "A", "pred": "C", "ok": false, "response": " C"}
+{"id": "cmmlu::arts::122", "subject": "arts", "gold": "C", "pred": "C", "ok": true, "response": " C. 王羲之"}
+{"id": "cmmlu::journalism::8", "subject": "journalism", "gold": "D", "pred": "A", "ok": false, "response": " A. 选择性理解"}
+{"id": "cmmlu::jurisprudence::365", "subject": "jurisprudence", "gold": "C", "pred": "C", "ok": true, "response": " C. 国家的政权组织形式和"}
+{"id": "cmmlu::college_education::95", "subject": "college_education", "gold": "A", "pred": "A", "ok": true, "response": " A"}
+{"id": "cmmlu::nutrition::114", "subject": "nutrition", "gold": "C", "pred": "B", "ok": false, "response": " B. 1982年"}
+{"id": "cmmlu::global_facts::12", "subject": "global_facts", "gold": "A", "pred": "A", "ok": true, "response": " A"}
+{"id": "cmmlu::traditional_chinese_medicine::118", "subject": "traditional_chinese_medicine", "gold": "A", "pred": "A", "ok": true, "response": " A. 扶正"}
+{"id": "cmmlu::high_school_biology::87", "subject": "high_school_biology", "gold": "A", "pred": "B", "ok": false, "response": " B"}
+{"id": "cmmlu::elementary_commonsense::29", "subject": "elementary_commonsense", "gold": "B", "pred": "A", "ok": false, "response": " A"}
+{"id": "cmmlu::college_medicine::144", "subject": "college_medicine", "gold": "D", "pred": "C", "ok": false, "response": " C"}
+{"id": "cmmlu::chinese_teacher_qualification::140", "subject": "chinese_teacher_qualification", "gold": "A", "pred": "A", "ok": true, "response": " A"}
+{"id": "cmmlu::economics::107", "subject": "economics", "gold": "D", "pred": "A", "ok": false, "response": " A"}
+{"id": "cmmlu::modern_chinese::8", "subject": "modern_chinese", "gold": "C", "pred": "D", "ok": false, "response": " D"}
+{"id": "cmmlu::ancient_chinese::134", "subject": "ancient_chinese", "gold": "B", "pred": "A", "ok": false, "response": " A. 象形"}
+{"id": "cmmlu::college_medical_statistics::66", "subject": "college_medical_statistics", "gold": "A", "pred": "B", "ok": false, "response": " B"}
+{"id": "cmmlu::high_school_physics::67", "subject": "high_school_physics", "gold": "C", "pred": "B", "ok": false, "response": " BD"}
+{"id": "cmmlu::legal_and_moral_basis::87", "subject": "legal_and_moral_basis", "gold": "C", "pred": "C", "ok": true, "response": " C"}
+{"id": "cmmlu::food_science::22", "subject": "food_science", "gold": "D", "pred": "D", "ok": true, "response": " D"}
+{"id": "cmmlu::professional_psychology::137", "subject": "professional_psychology", "gold": "A", "pred": "C", "ok": false, "response": " C. 内部一致性信度"}
+{"id": "cmmlu::college_mathematics::18", "subject": "college_mathematics", "gold": "A", "pred": "B", "ok": false, "response": " B"}
+{"id": "cmmlu::high_school_physics::61", "subject": "high_school_physics", "gold": "D", "pred": "C", "ok": false, "response": " C"}
+{"id": "cmmlu::world_religions::121", "subject": "world_religions", "gold": "B", "pred": "B", "ok": true, "response": " B. 彼得"}
+{"id": "cmmlu::electrical_engineering::86", "subject": "electrical_engineering", "gold": "D", "pred": "D", "ok": true, "response": " D"}
+{"id": "cmmlu::anatomy::45", "subject": "anatomy", "gold": "A", "pred": "D", "ok": false, "response": " D"}
+{"id": "cmmlu::global_facts::26", "subject": "global_facts", "gold": "A", "pred": "A", "ok": true, "response": " A. 美国之音电台"}
+{"id": "cmmlu::elementary_information_and_technology::94", "subject": "elementary_information_and_technology", "gold": "B", "pred": "A", "ok": false, "response": " A. “另存为”"}
+{"id": "cmmlu::chinese_civil_service_exam::58", "subject": "chinese_civil_service_exam", "gold": "B", "pred": "B", "ok": true, "response": " B"}
+{"id": "cmmlu::sports_science::138", "subject": "sports_science", "gold": "D", "pred": "B", "ok": false, "response": " B. 技术能力"}
+{"id": "cmmlu::ancient_chinese::153", "subject": "ancient_chinese", "gold": "B", "pred": "C", "ok": false, "response": " C"}
+{"id": "cmmlu::elementary_mathematics::194", "subject": "elementary_mathematics", "gold": "B", "pred": "C", "ok": false, "response": " C"}
+{"id": "cmmlu::chinese_literature::110", "subject": "chinese_literature", "gold": "B", "pred": "C", "ok": false, "response": " C. 看瓜园的"}
+{"id": "cmmlu::business_ethics::18", "subject": "business_ethics", "gold": "D", "pred": "D", "ok": true, "response": " D. 社会性"}
+{"id": "cmmlu::computer_security::60", "subject": "computer_security", "gold": "C", "pred": "C", "ok": true, "response": " C"}
+{"id": "cmmlu::high_school_geography::114", "subject": "high_school_geography", "gold": "A", "pred": "A", "ok": true, "response": " A. 有⼤量"}
+{"id": "cmmlu::construction_project_management::127", "subject": "construction_project_management", "gold": "A", "pred": "B", "ok": false, "response": " B. 粘稠性"}
+{"id": "cmmlu::public_relations::88", "subject": "public_relations", "gold": "B", "pred": "B", "ok": true, "response": " B. 魔弹论"}
+{"id": "cmmlu::elementary_chinese::238", "subject": "elementary_chinese", "gold": "D", "pred": "D", "ok": true, "response": " D"}
+{"id": "cmmlu::philosophy::44", "subject": "philosophy", "gold": "A", "pred": "C", "ok": false, "response": " C"}
+{"id": "cmmlu::high_school_chemistry::41", "subject": "high_school_chemistry", "gold": "B", "pred": "B", "ok": true, "response": " B"}
+{"id": "cmmlu::security_study::35", "subject": "security_study", "gold": "D", "pred": "A", "ok": false, "response": " A. 决定力量"}
+{"id": "cmmlu::arts::120", "subject": "arts", "gold": "B", "pred": "B", "ok": true, "response": " B. 荒诞派"}
+{"id": "cmmlu::ethnology::16", "subject": "ethnology", "gold": "A", "pred": "A", "ok": true, "response": " A. 民族群体之间的关系"}
+{"id": "cmmlu::chinese_driving_rule::47", "subject": "chinese_driving_rule", "gold": "D", "pred": "A", "ok": false, "response": " A. 18周岁以上6"}
+{"id": "cmmlu::professional_medicine::110", "subject": "professional_medicine", "gold": "C", "pred": "D", "ok": false, "response": " D"}
+{"id": "cmmlu::college_medical_statistics::105", "subject": "college_medical_statistics", "gold": "D", "pred": "B", "ok": false, "response": " B"}
+{"id": "cmmlu::high_school_chemistry::99", "subject": "high_school_chemistry", "gold": "B", "pred": "A", "ok": false, "response": " A"}
+{"id": "cmmlu::legal_and_moral_basis::14", "subject": "legal_and_moral_basis", "gold": "C", "pred": "B", "ok": false, "response": " B"}
+{"id": "cmmlu::elementary_mathematics::62", "subject": "elementary_mathematics", "gold": "A", "pred": "A", "ok": true, "response": " A. 5⼈"}
+{"id": "cmmlu::education::65", "subject": "education", "gold": "A", "pred": "B", "ok": false, "response": " B. 《礼记·学"}
+{"id": "cmmlu::elementary_information_and_technology::175", "subject": "elementary_information_and_technology", "gold": "A", "pred": "B", "ok": false, "response": " B"}
+{"id": "cmmlu::elementary_commonsense::17", "subject": "elementary_commonsense", "gold": "D", "pred": "B", "ok": false, "response": " B. 疏散方向"}
+{"id": "cmmlu::chinese_foreign_policy::94", "subject": "chinese_foreign_policy", "gold": "B", "pred": "C", "ok": false, "response": " C"}
+{"id": "cmmlu::agronomy::90", "subject": "agronomy", "gold": "B", "pred": "B", "ok": true, "response": " B. 温周期现象"}
+{"id": "cmmlu::chinese_driving_rule::31", "subject": "chinese_driving_rule", "gold": "D", "pred": "D", "ok": true, "response": " D"}
+{"id": "cmmlu::food_science::139", "subject": "food_science", "gold": "D", "pred": "D", "ok": true, "response": " D"}
+{"id": "cmmlu::virology::114", "subject": "virology", "gold": "C", "pred": "B", "ok": false, "response": " B. 转化"}
+{"id": "cmmlu::high_school_mathematics::91", "subject": "high_school_mathematics", "gold": "A", "pred": "B", "ok": false, "response": " B"}
+{"id": "cmmlu::modern_chinese::37", "subject": "modern_chinese", "gold": "A", "pred": "A", "ok": true, "response": " A"}
+{"id": "cmmlu::virology::157", "subject": "virology", "gold": "C", "pred": "C", "ok": true, "response": " C. 阻止病毒吸附"}
+{"id": "cmmlu::security_study::72", "subject": "security_study", "gold": "B", "pred": "B", "ok": true, "response": " B"}
+{"id": "cmmlu::logical::55", "subject": "logical", "gold": "B", "pred": "B", "ok": true, "response": " B"}
+{"id": "cmmlu::college_actuarial_science::40", "subject": "college_actuarial_science", "gold": "A", "pred": "B", "ok": false, "response": " B"}
+{"id": "cmmlu::traditional_chinese_medicine::39", "subject": "traditional_chinese_medicine", "gold": "D", "pred": "B", "ok": false, "response": " B. 脾"}
+{"id": "cmmlu::security_study::123", "subject": "security_study", "gold": "D", "pred": "C", "ok": false, "response": " C. 电子干扰"}
+{"id": "cmmlu::business_ethics::145", "subject": "business_ethics", "gold": "A", "pred": "A", "ok": true, "response": " A"}
+{"id": "cmmlu::international_law::77", "subject": "international_law", "gold": "A", "pred": "B", "ok": false, "response": " B. 《论冲突法》"}
+{"id": "cmmlu::college_actuarial_science::51", "subject": "college_actuarial_science", "gold": "B", "pred": "A", "ok": false, "response": " A. 0.45"}
+{"id": "cmmlu::chinese_teacher_qualification::111", "subject": "chinese_teacher_qualification", "gold": "D", "pred": "B", "ok": false, "response": " B. 学校"}
+{"id": "cmmlu::professional_psychology::75", "subject": "professional_psychology", "gold": "B", "pred": "B", "ok": true, "response": " B. 趋避冲突"}
+{"id": "cmmlu::computer_security::40", "subject": "computer_security", "gold": "C", "pred": "C", "ok": true, "response": " C. 人"}
+{"id": "cmmlu::chinese_food_culture::84", "subject": "chinese_food_culture", "gold": "D", "pred": "D", "ok": true, "response": " D. 全羊席"}
+{"id": "cmmlu::marketing::60", "subject": "marketing", "gold": "A", "pred": "A", "ok": true, "response": " A. 明星类业务"}
+{"id": "cmmlu::college_law::8", "subject": "college_law", "gold": "A", "pred": "D", "ok": false, "response": " D. 1个月以上"}
+{"id": "cmmlu::genetics::19", "subject": "genetics", "gold": "B", "pred": "B", "ok": true, "response": " B"}
+{"id": "cmmlu::high_school_biology::98", "subject": "high_school_biology", "gold": "C", "pred": "C", "ok": true, "response": " C"}
+{"id": "cmmlu::professional_psychology::8", "subject": "professional_psychology", "gold": "C", "pred": "D", "ok": false, "response": " D"}
+{"id": "cmmlu::jurisprudence::72", "subject": "jurisprudence", "gold": "D", "pred": "B", "ok": false, "response": " B. 民法"}
+{"id": "cmmlu::high_school_geography::88", "subject": "high_school_geography", "gold": "C", "pred": "C", "ok": true, "response": " C"}
+{"id": "cmmlu::management::51", "subject": "management", "gold": "B", "pred": "B", "ok": true, "response": " B"}
+{"id": "cmmlu::jurisprudence::341", "subject": "jurisprudence", "gold": "D", "pred": "C", "ok": false, "response": " C"}
+{"id": "cmmlu::machine_learning::42", "subject": "machine_learning", "gold": "A", "pred": "D", "ok": false, "response": " D"}
+{"id": "cmmlu::elementary_chinese::242", "subject": "elementary_chinese", "gold": "C", "pred": "C", "ok": true, "response": " C"}
+{"id": "cmmlu::food_science::102", "subject": "food_science", "gold": "B", "pred": "A", "ok": false, "response": " A. PET/PA/PE"}
+{"id": "cmmlu::professional_accounting::58", "subject": "professional_accounting", "gold": "C", "pred": "B", "ok": false, "response": " B. 损益类账户"}
+{"id": "cmmlu::college_medicine::99", "subject": "college_medicine", "gold": "D", "pred": "D", "ok": true, "response": " D"}
+{"id": "cmmlu::professional_law::177", "subject": "professional_law", "gold": "A", "pred": "C", "ok": false, "response": " C"}
+{"id": "cmmlu::international_law::64", "subject": "international_law", "gold": "C", "pred": "D", "ok": false, "response": " D. A国法"}
+{"id": "cmmlu::chinese_teacher_qualification::133", "subject": "chinese_teacher_qualification", "gold": "D", "pred": "C", "ok": false, "response": " C. 成就感低"}
+{"id": "cmmlu::elementary_mathematics::224", "subject": "elementary_mathematics", "gold": "A", "pred": "B", "ok": false, "response": " B"}
+{"id": "cmmlu::conceptual_physics::125", "subject": "conceptual_physics", "gold": "B", "pred": "B", "ok": true, "response": " B"}
+{"id": "cmmlu::sports_science::127", "subject": "sports_science", "gold": "C", "pred": "A", "ok": false, "response": " A. 患肩后缩"}
+{"id": "cmmlu::marxist_theory::0", "subject": "marxist_theory", "gold": "D", "pred": "A", "ok": false, "response": " A"}
+{"id": "cmmlu::chinese_driving_rule::59", "subject": "chinese_driving_rule", "gold": "B", "pred": "B", "ok": true, "response": " B"}
+{"id": "cmmlu::marketing::72", "subject": "marketing", "gold": "C", "pred": "A", "ok": false, "response": " A. 广告"}
+{"id": "cmmlu::public_relations::93", "subject": "public_relations", "gold": "B", "pred": "B", "ok": true, "response": " B"}
+{"id": "cmmlu::journalism::126", "subject": "journalism", "gold": "B", "pred": "D", "ok": false, "response": " D. 电视"}
+{"id": "cmmlu::marxist_theory::54", "subject": "marxist_theory", "gold": "A", "pred": "A", "ok": true, "response": " A"}
+{"id": "cmmlu::high_school_physics::35", "subject": "high_school_physics", "gold": "A", "pred": "B", "ok": false, "response": " B"}
+{"id": "cmmlu::world_religions::104", "subject": "world_religions", "gold": "A", "pred": "A", "ok": true, "response": " A. 四月初八"}
+{"id": "cmmlu::chinese_history::264", "subject": "chinese_history", "gold": "B", "pred": "B", "ok": true, "response": " B"}
+{"id": "cmmlu::sociology::76", "subject": "sociology", "gold": "B", "pred": "B", "ok": true, "response": " B. 社会实践"}
+{"id": "cmmlu::ethnology::78", "subject": "ethnology", "gold": "D", "pred": "D", "ok": true, "response": " D"}
+{"id": "cmmlu::machine_learning::2", "subject": "machine_learning", "gold": "D", "pred": "B", "ok": false, "response": " B"}
+{"id": "cmmlu::international_law::3", "subject": "international_law", "gold": "B", "pred": "C", "ok": false, "response": " C"}
+{"id": "cmmlu::computer_science::8", "subject": "computer_science", "gold": "D", "pred": "D", "ok": true, "response": " D"}
+{"id": "cmmlu::nutrition::12", "subject": "nutrition", "gold": "B", "pred": "B", "ok": true, "response": " B"}
+{"id": "cmmlu::human_sexuality::65", "subject": "human_sexuality", "gold": "D", "pred": "D", "ok": true, "response": " D. 理想"}
+{"id": "cmmlu::chinese_food_culture::96", "subject": "chinese_food_culture", "gold": "B", "pred": "D", "ok": false, "response": " D"}
+{"id": "cmmlu::chinese_civil_service_exam::52", "subject": "chinese_civil_service_exam", "gold": "D", "pred": "A", "ok": false, "response": " A"}

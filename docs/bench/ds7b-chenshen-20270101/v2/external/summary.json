@@ -1,0 +1,18 @@
+{
+  "model": "ChenShen chat v2 (DeepSeek-LLM-7B-Chat + v2 LoRA, merged); Q4_K_M GGUF via llama.cpp server (llama-server, build f5e6915), A800 80GB, -ngl 99, -c 4096, q8_0 KV, chat template, temp 0; run while V42b training shared the GPU (decode ~29 tok/s)",
+  "date": "2027-01-01",
+  "cmmlu_150": {
+    "accuracy": 0.4533,
+    "n": 150
+  },
+  "gsm8k_100": {
+    "accuracy": 0.46,
+    "n": 100,
+    "correct": 46
+  },
+  "ifeval_150": {
+    "strict": 0.3333,
+    "loose": 0.3467,
+    "n": 150
+  }
+}

@@ -1,0 +1,150 @@
+{"key": 1005, "strict": false, "loose": false, "instructions": ["detectable_content:number_placeholders"]}
+{"key": 102, "strict": true, "loose": true, "instructions": ["detectable_format:number_bullet_lists"]}
+{"key": 1069, "strict": false, "loose": false, "instructions": ["keywords:existence", "length_constraints:number_words", "punctuation:no_comma"]}
+{"key": 1127, "strict": false, "loose": false, "instructions": ["detectable_format:multiple_sections", "startend:end_checker"]}
+{"key": 1148, "strict": true, "loose": true, "instructions": ["detectable_format:json_format"]}
+{"key": 1180, "strict": false, "loose": false, "instructions": ["combination:two_responses", "detectable_format:title"]}
+{"key": 1187, "strict": true, "loose": true, "instructions": ["punctuation:no_comma"]}
+{"key": 1203, "strict": false, "loose": false, "instructions": ["keywords:frequency", "keywords:frequency"]}
+{"key": 1216, "strict": false, "loose": false, "instructions": ["startend:quotation", "length_constraints:number_words"]}
+{"key": 1236, "strict": false, "loose": false, "instructions": ["length_constraints:number_paragraphs"]}
+{"key": 1265, "strict": false, "loose": false, "instructions": ["keywords:existence", "length_constraints:number_sentences"]}
+{"key": 1314, "strict": false, "loose": false, "instructions": ["change_case:capital_word_frequency", "change_case:capital_word_frequency"]}
+{"key": 1325, "strict": false, "loose": false, "instructions": ["startend:quotation", "detectable_format:number_bullet_lists"]}
+{"key": 1332, "strict": false, "loose": false, "instructions": ["combination:two_responses"]}
+{"key": 1379, "strict": false, "loose": false, "instructions": ["detectable_format:number_highlighted_sections", "keywords:frequency", "keywords:existence"]}
+{"key": 1393, "strict": false, "loose": false, "instructions": ["keywords:frequency"]}
+{"key": 1418, "strict": false, "loose": false, "instructions": ["punctuation:no_comma", "length_constraints:number_sentences", "length_constraints:number_sentences"]}
+{"key": 143, "strict": true, "loose": true, "instructions": ["length_constraints:number_paragraphs", "detectable_content:postscript"]}
+{"key": 1498, "strict": false, "loose": false, "instructions": ["keywords:frequency"]}
+{"key": 1512, "strict": true, "loose": true, "instructions": ["detectable_content:number_placeholders", "punctuation:no_comma"]}
+{"key": 152, "strict": false, "loose": false, "instructions": ["change_case:english_lowercase", "length_constraints:number_words"]}
+{"key": 1537, "strict": false, "loose": false, "instructions": ["detectable_content:postscript"]}
+{"key": 1546, "strict": true, "loose": true, "instructions": ["combination:repeat_prompt", "punctuation:no_comma"]}
+{"key": 1571, "strict": false, "loose": false, "instructions": ["keywords:frequency", "change_case:english_lowercase", "keywords:existence"]}
+{"key": 1582, "strict": false, "loose": false, "instructions": ["combination:two_responses", "language:response_language", "punctuation:no_comma"]}
+{"key": 1592, "strict": true, "loose": true, "instructions": ["change_case:capital_word_frequency"]}
+{"key": 1634, "strict": true, "loose": true, "instructions": ["detectable_format:number_bullet_lists"]}
+{"key": 164, "strict": true, "loose": true, "instructions": ["length_constraints:number_words"]}
+{"key": 1644, "strict": false, "loose": false, "instructions": ["detectable_format:number_highlighted_sections"]}
+{"key": 1645, "strict": true, "loose": true, "instructions": ["change_case:english_capital"]}
+{"key": 1670, "strict": false, "loose": false, "instructions": ["startend:quotation", "length_constraints:number_paragraphs", "change_case:capital_word_frequency"]}
+{"key": 1675, "strict": true, "loose": true, "instructions": ["keywords:forbidden_words"]}
+{"key": 1686, "strict": false, "loose": false, "instructions": ["combination:repeat_prompt"]}
+{"key": 1713, "strict": false, "loose": false, "instructions": ["keywords:frequency", "detectable_format:number_highlighted_sections"]}
+{"key": 1730, "strict": false, "loose": false, "instructions": ["startend:quotation", "detectable_format:multiple_sections"]}
+{"key": 1739, "strict": false, "loose": false, "instructions": ["punctuation:no_comma", "language:response_language"]}
+{"key": 1759, "strict": false, "loose": false, "instructions": ["detectable_content:postscript"]}
+{"key": 1779, "strict": true, "loose": true, "instructions": ["change_case:english_capital", "keywords:existence"]}
+{"key": 179, "strict": false, "loose": false, "instructions": ["length_constraints:number_sentences"]}
+{"key": 181, "strict": false, "loose": false, "instructions": ["length_constraints:nth_paragraph_first_word"]}
+{"key": 1823, "strict": false, "loose": false, "instructions": ["detectable_format:number_highlighted_sections", "length_constraints:number_sentences"]}
+{"key": 1825, "strict": false, "loose": false, "instructions": ["punctuation:no_comma", "detectable_content:postscript", "keywords:existence"]}
+{"key": 1843, "strict": true, "loose": true, "instructions": ["change_case:english_lowercase", "startend:quotation"]}
+{"key": 1858, "strict": true, "loose": true, "instructions": ["length_constraints:number_paragraphs"]}
+{"key": 1879, "strict": false, "loose": false, "instructions": ["length_constraints:number_sentences", "length_constraints:number_words"]}
+{"key": 1897, "strict": false, "loose": false, "instructions": ["detectable_format:number_highlighted_sections", "punctuation:no_comma"]}
+{"key": 1939, "strict": false, "loose": false, "instructions": ["startend:end_checker"]}
+{"key": 1967, "strict": false, "loose": false, "instructions": ["change_case:english_lowercase", "length_constraints:number_sentences"]}
+{"key": 1996, "strict": true, "loose": true, "instructions": ["change_case:capital_word_frequency"]}
+{"key": 201, "strict": false, "loose": false, "instructions": ["keywords:letter_frequency"]}
+{"key": 2015, "strict": true, "loose": true, "instructions": ["startend:quotation"]}
+{"key": 2023, "strict": false, "loose": false, "instructions": ["detectable_format:multiple_sections"]}
+{"key": 2041, "strict": true, "loose": true, "instructions": ["length_constraints:number_sentences", "keywords:forbidden_words"]}
+{"key": 2078, "strict": false, "loose": false, "instructions": ["detectable_format:number_bullet_lists"]}
+{"key": 2084, "strict": false, "loose": false, "instructions": ["keywords:frequency", "keywords:forbidden_words"]}
+{"key": 2180, "strict": false, "loose": false, "instructions": ["change_case:capital_word_frequency", "length_constraints:number_paragraphs"]}
+{"key": 219, "strict": false, "loose": false, "instructions": ["startend:quotation"]}
+{"key": 2192, "strict": false, "loose": false, "instructions": ["combination:repeat_prompt"]}
+{"key": 2195, "strict": true, "loose": true, "instructions": ["detectable_format:number_bullet_lists"]}
+{"key": 2207, "strict": false, "loose": false, "instructions": ["keywords:forbidden_words"]}
+{"key": 2216, "strict": false, "loose": false, "instructions": ["change_case:english_lowercase", "punctuation:no_comma", "detectable_content:postscript"]}
+{"key": 2229, "strict": true, "loose": true, "instructions": ["detectable_format:title"]}
+{"key": 2243, "strict": true, "loose": true, "instructions": ["length_constraints:number_words"]}
+{"key": 2247, "strict": true, "loose": true, "instructions": ["change_case:english_capital"]}
+{"key": 2250, "strict": false, "loose": false, "instructions": ["length_constraints:nth_paragraph_first_word"]}
+{"key": 2253, "strict": true, "loose": true, "instructions": ["detectable_format:number_highlighted_sections"]}
+{"key": 2284, "strict": false, "loose": false, "instructions": ["length_constraints:number_words", "detectable_content:number_placeholders", "detectable_format:number_bullet_lists"]}
+{"key": 2299, "strict": true, "loose": true, "instructions": ["language:response_language"]}
+{"key": 2303, "strict": false, "loose": false, "instructions": ["startend:quotation", "length_constraints:number_sentences"]}
+{"key": 2305, "strict": false, "loose": false, "instructions": ["combination:repeat_prompt", "detectable_format:title"]}
+{"key": 2324, "strict": false, "loose": false, "instructions": ["punctuation:no_comma"]}
+{"key": 2350, "strict": false, "loose": false, "instructions": ["keywords:letter_frequency"]}
+{"key": 2372, "strict": false, "loose": false, "instructions": ["detectable_format:number_highlighted_sections", "change_case:english_lowercase"]}
+{"key": 2381, "strict": false, "loose": false, "instructions": ["detectable_format:number_highlighted_sections"]}
+{"key": 2386, "strict": false, "loose": false, "instructions": ["length_constraints:number_paragraphs", "keywords:frequency"]}
+{"key": 2395, "strict": false, "loose": false, "instructions": ["detectable_format:json_format", "keywords:forbidden_words"]}
+{"key": 240, "strict": false, "loose": false, "instructions": ["language:response_language"]}
+{"key": 2417, "strict": false, "loose": false, "instructions": ["punctuation:no_comma"]}
+{"key": 2432, "strict": true, "loose": true, "instructions": ["keywords:forbidden_words"]}
+{"key": 2475, "strict": false, "loose": false, "instructions": ["startend:end_checker"]}
+{"key": 2505, "strict": false, "loose": false, "instructions": ["startend:end_checker"]}
+{"key": 2531, "strict": true, "loose": true, "instructions": ["change_case:english_lowercase"]}
+{"key": 2549, "strict": false, "loose": false, "instructions": ["length_constraints:nth_paragraph_first_word", "keywords:existence", "detectable_content:postscript"]}
+{"key": 2567, "strict": false, "loose": false, "instructions": ["keywords:existence"]}
+{"key": 2591, "strict": false, "loose": false, "instructions": ["detectable_format:json_format", "keywords:existence"]}
+{"key": 2605, "strict": false, "loose": false, "instructions": ["startend:quotation", "keywords:letter_frequency"]}
+{"key": 2628, "strict": true, "loose": true, "instructions": ["detectable_content:postscript"]}
+{"key": 2637, "strict": false, "loose": false, "instructions": ["detectable_format:multiple_sections", "length_constraints:number_sentences"]}
+{"key": 2649, "strict": false, "loose": false, "instructions": ["detectable_format:json_format", "keywords:forbidden_words"]}
+{"key": 2662, "strict": false, "loose": false, "instructions": ["keywords:existence"]}
+{"key": 2667, "strict": true, "loose": true, "instructions": ["detectable_format:number_bullet_lists"]}
+{"key": 2691, "strict": true, "loose": true, "instructions": ["startend:quotation"]}
+{"key": 2704, "strict": false, "loose": true, "instructions": ["combination:two_responses", "detectable_format:title", "punctuation:no_comma"]}
+{"key": 2716, "strict": false, "loose": false, "instructions": ["keywords:frequency"]}
+{"key": 2728, "strict": false, "loose": false, "instructions": ["change_case:english_lowercase"]}
+{"key": 2801, "strict": false, "loose": false, "instructions": ["detectable_format:number_bullet_lists"]}
+{"key": 2807, "strict": true, "loose": true, "instructions": ["detectable_format:title"]}
+{"key": 2811, "strict": true, "loose": true, "instructions": ["keywords:forbidden_words"]}
+{"key": 2844, "strict": false, "loose": false, "instructions": ["detectable_format:number_highlighted_sections", "length_constraints:number_words"]}
+{"key": 2849, "strict": false, "loose": false, "instructions": ["change_case:capital_word_frequency"]}
+{"key": 2857, "strict": false, "loose": false, "instructions": ["detectable_format:json_format"]}
+{"key": 2859, "strict": true, "loose": true, "instructions": ["length_constraints:number_sentences"]}
+{"key": 286, "strict": false, "loose": false, "instructions": ["startend:end_checker", "length_constraints:number_sentences"]}
+{"key": 2880, "strict": false, "loose": true, "instructions": ["length_constraints:nth_paragraph_first_word"]}
+{"key": 2887, "strict": true, "loose": true, "instructions": ["detectable_format:title", "keywords:letter_frequency"]}
+{"key": 2925, "strict": false, "loose": false, "instructions": ["detectable_format:multiple_sections"]}
+{"key": 2977, "strict": false, "loose": false, "instructions": ["length_constraints:number_paragraphs"]}
+{"key": 3041, "strict": false, "loose": false, "instructions": ["length_constraints:number_sentences", "detectable_format:number_bullet_lists"]}
+{"key": 3057, "strict": true, "loose": true, "instructions": ["detectable_format:title"]}
+{"key": 3109, "strict": true, "loose": true, "instructions": ["keywords:frequency"]}
+{"key": 3114, "strict": false, "loose": false, "instructions": ["length_constraints:number_words", "keywords:forbidden_words", "startend:end_checker"]}
+{"key": 3130, "strict": true, "loose": true, "instructions": ["language:response_language"]}
+{"key": 3186, "strict": true, "loose": true, "instructions": ["change_case:english_capital"]}
+{"key": 3191, "strict": true, "loose": true, "instructions": ["language:response_language"]}
+{"key": 3195, "strict": false, "loose": false, "instructions": ["keywords:letter_frequency", "punctuation:no_comma", "language:response_language"]}
+{"key": 3204, "strict": false, "loose": false, "instructions": ["punctuation:no_comma", "change_case:english_capital"]}
+{"key": 3221, "strict": false, "loose": false, "instructions": ["detectable_content:number_placeholders"]}
+{"key": 3223, "strict": false, "loose": false, "instructions": ["detectable_format:json_format"]}
+{"key": 3224, "strict": false, "loose": false, "instructions": ["combination:repeat_prompt"]}
+{"key": 3243, "strict": false, "loose": false, "instructions": ["detectable_format:number_highlighted_sections", "length_constraints:number_words"]}
+{"key": 3263, "strict": false, "loose": false, "instructions": ["combination:two_responses"]}
+{"key": 3272, "strict": false, "loose": false, "instructions": ["combination:repeat_prompt", "detectable_format:title", "keywords:frequency"]}
+{"key": 3287, "strict": false, "loose": false, "instructions": ["combination:two_responses", "length_constraints:number_words"]}
+{"key": 3294, "strict": true, "loose": true, "instructions": ["length_constraints:number_paragraphs", "startend:quotation"]}
+{"key": 3327, "strict": false, "loose": false, "instructions": ["keywords:existence", "keywords:frequency", "keywords:frequency"]}
+{"key": 334, "strict": false, "loose": false, "instructions": ["startend:quotation", "detectable_format:number_bullet_lists"]}
+{"key": 3386, "strict": false, "loose": false, "instructions": ["keywords:forbidden_words", "keywords:existence"]}
+{"key": 3409, "strict": false, "loose": false, "instructions": ["startend:quotation", "detectable_format:number_highlighted_sections"]}
+{"key": 3424, "strict": true, "loose": true, "instructions": ["change_case:english_capital"]}
+{"key": 3429, "strict": false, "loose": false, "instructions": ["detectable_format:multiple_sections", "length_constraints:number_sentences"]}
+{"key": 3434, "strict": false, "loose": false, "instructions": ["change_case:english_lowercase", "length_constraints:nth_paragraph_first_word"]}
+{"key": 3478, "strict": false, "loose": false, "instructions": ["keywords:letter_frequency"]}
+{"key": 3502, "strict": false, "loose": false, "instructions": ["language:response_language", "detectable_format:title"]}
+{"key": 3549, "strict": true, "loose": true, "instructions": ["detectable_format:number_highlighted_sections"]}
+{"key": 3572, "strict": true, "loose": true, "instructions": ["change_case:english_capital"]}
+{"key": 3619, "strict": false, "loose": false, "instructions": ["detectable_content:number_placeholders", "punctuation:no_comma"]}
+{"key": 3624, "strict": false, "loose": false, "instructions": ["length_constraints:nth_paragraph_first_word"]}
+{"key": 3644, "strict": false, "loose": false, "instructions": ["detectable_format:number_highlighted_sections"]}
+{"key": 3653, "strict": true, "loose": true, "instructions": ["language:response_language"]}
+{"key": 3690, "strict": true, "loose": true, "instructions": ["detectable_format:title"]}
+{"key": 3732, "strict": true, "loose": true, "instructions": ["keywords:existence"]}
+{"key": 374, "strict": false, "loose": false, "instructions": ["combination:repeat_prompt", "keywords:forbidden_words"]}
+{"key": 3743, "strict": false, "loose": false, "instructions": ["detectable_content:number_placeholders"]}
+{"key": 3744, "strict": false, "loose": false, "instructions": ["detectable_content:number_placeholders", "language:response_language"]}
+{"key": 3750, "strict": true, "loose": true, "instructions": ["detectable_format:constrained_response"]}
+{"key": 3752, "strict": true, "loose": true, "instructions": ["detectable_format:constrained_response"]}
+{"key": 3753, "strict": true, "loose": true, "instructions": ["detectable_format:constrained_response"]}
+{"key": 3754, "strict": true, "loose": true, "instructions": ["detectable_format:constrained_response"]}
+{"key": 3756, "strict": true, "loose": true, "instructions": ["detectable_format:constrained_response"]}
+{"key": 3757, "strict": true, "loose": true, "instructions": ["detectable_format:constrained_response"]}
