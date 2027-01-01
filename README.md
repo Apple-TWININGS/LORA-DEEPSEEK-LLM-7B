@@ -15,7 +15,7 @@
 - **同数据下换 chat 底座 = +33 L0 / +33 strict / +46 LLM**；v2 数据套在 base 上 ≈ 持平（408→410）。
 - 分维亮点（v1 → chat v2，610-v1 L0）：reasoning 16→31、knowledge 66→70、code 15→19、fmt 8→11、translation 18→21、safety 46→49（49/49）、domain 92→96；agent 85→81、creative 23→19。
 - 610 榜 API 锚点（同 judge_v5 口径）：Qwen2.5-1.5B-Instruct 396、Qwen3-1.7B 404、Kimi-K3 532、DeepSeek-v4-pro 520。
-- 其它：WMT23（chat v2，见 `docs/bench/ds7b-v2-20270101.md`）；HardBench v1（v1 base-7B 37/90，chat v2 待跑）。
+- **WMT23（200 句留出，COMET-22）**：v1 base-7B 0.5794 → **chat v2 0.8093**（en→zh 0.8323 / zh→en 0.7862）；1.5B V33-DPO 0.7342。HardBench v1：v1 base-7B 37/90（chat v2 待跑）。
 - 口径提醒：v1/base v2 用 plain 格式、chat v2 用 chat 模板；v1 与 v2 的 rank/length/数据量不同 → 「chat v2 vs v1」是整套对比，「base v2 vs chat v2」才是同数据底座对比。
 
 ## 目录
